@@ -21,6 +21,8 @@
 | 28.11.2026 20:31 | Karussell (media/2026-11-26_karussell/01–06.jpg, Behandlungsablauf) | 18116147480127945 | https://www.instagram.com/p/DgTAxAzGbLz/ – Caption inkl. Hashtags vollständig |
 | 28.11.2026 20:36 | Story Frame 1 (media/2026-11-27_story/01.jpg, Podologie oder Fußpflege) | 17915186067482734 | https://www.instagram.com/stories/podologie.moenchengladbach/4040578824681396923 |
 | 28.11.2026 20:36 | Story Frame 2 (media/2026-11-27_story/02.jpg, Podologie oder Fußpflege) | 17920655223534709 | https://www.instagram.com/stories/podologie.moenchengladbach/4040578967833004163 |
+| 29.11.2026 18:31 | Reel (media/2026-11-29_reel-stein-im-schuh.mp4, Stein im Schuh – Diabetes, kindgerecht) | 18430789234158409 | https://www.instagram.com/reel/DgVXvDigUfD/ – Caption inkl. Hashtags vollständig |
+| 29.11.2026 18:33 | YouTube Short (media/2026-11-29_reel-stein-im-schuh.mp4, „Diabetes: Der Stein, den man nicht spürt #Shorts“) | Ace5s42n3Ms | https://www.youtube.com/shorts/Ace5s42n3Ms – öffentlich |
 
 ## Fehler
 
