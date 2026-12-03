@@ -147,4 +147,4 @@ Tägliche Reichweite (Pazifik-Tag): 20.–22.11. je 1 · 23.11. (Karussell 18:42
 
 ## Musik (03.12.)
 Reels 6-8 mit CC0-Musik unterlegt (leise, Ducking unter der Stimme). Quelle: github.com/uncle-sheepsky/duru-ai-cc0-bgm (CC0 1.0, keine Nennung nötig).
-Reel 6: duru-zoneout-01-melty-afternoon, Reel 7: duru-zoneout-12-hophop-slip-jig, Reel 8: duru-zoneout-06-sleepy-bossa.
+Reel 5: duru-zoneout-02-nosebubble-polka, Reel 6: duru-zoneout-01-melty-afternoon, Reel 7: duru-zoneout-12-hophop-slip-jig, Reel 8: duru-zoneout-06-sleepy-bossa.
