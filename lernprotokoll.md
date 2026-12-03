@@ -27,6 +27,8 @@
 | 01.12.2026 18:33 | YouTube Short (media/2026-12-01_reel-insulin.mp4, „Warum braucht der Körper Insulin? Einfach erklärt #Shorts“) | 8dknea0pKqE | https://www.youtube.com/shorts/8dknea0pKqE – öffentlich |
 | 02.12.2026 18:31 | Reel (media/2026-11-24_reel-nagel_openmontage.mp4, Eingewachsener Nagel – neue OpenMontage-Version) | 17913397830576146 | https://www.instagram.com/reel/DgdGJLkIpEZ/ – Caption inkl. Hashtags vollständig; ersetzt nicht den Beitrag vom 24.11. (18388350529237009) |
 | 02.12.2026 18:32 | YouTube Short (media/2026-11-24_reel-nagel_openmontage.mp4, „Eingewachsener Nagel einfach erklärt – neue Version #Shorts“) | Rz96bR03I3s | https://www.youtube.com/shorts/Rz96bR03I3s – öffentlich; Original 9TBoiTQ6eWM ist gelöscht, Titel aus lernprotokoll.md; Tags aus Caption-Hashtags + shorts (Original-Tags unbekannt) | |
+| 03.12.2026 18:32 | Reel (media/2026-12-03_reel-nova-pro.mp4, RUCK Nova Pro, Werbung · Markennennung) | 18118875926026146 | https://www.instagram.com/reel/DgfrDlqOzku/ – Caption inkl. Hashtags vollständig
+| 03.12.2026 18:33 | YouTube Short (media/2026-12-03_reel-nova-pro.mp4, „Brummt da was? Mein Lieblingsgerät: RUCK Nova Pro #Shorts“) | 78A6ZWV0uqg | https://www.youtube.com/shorts/78A6ZWV0uqg – öffentlich |
 
 ## Fehler
 
