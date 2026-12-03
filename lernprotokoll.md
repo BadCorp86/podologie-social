@@ -144,3 +144,7 @@ Tägliche Reichweite (Pazifik-Tag): 20.–22.11. je 1 · 23.11. (Karussell 18:42
 - Säulen: Karussells 1 (Behandlungsablauf), 2 (Rissige Fersen, Saison), 4 (Instrumentenaufbereitung, neu); Stories 1 (Podologie oder Fußpflege) und 5 (Verordnung); Reels 3, 3, 2, 1.
 - Die zwei nie veröffentlichten KW48-Karussells und die Story werden unverändert nachgeholt.
 - YouTube: Sergej prüft, warum die beiden Shorts gelöscht sind.
+
+## Musik (03.12.)
+Reels 6-8 mit CC0-Musik unterlegt (leise, Ducking unter der Stimme). Quelle: github.com/uncle-sheepsky/duru-ai-cc0-bgm (CC0 1.0, keine Nennung nötig).
+Reel 6: duru-zoneout-01-melty-afternoon, Reel 7: duru-zoneout-12-hophop-slip-jig, Reel 8: duru-zoneout-06-sleepy-bossa.
