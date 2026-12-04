@@ -29,6 +29,7 @@
 | 02.12.2026 18:32 | YouTube Short (media/2026-11-24_reel-nagel_openmontage.mp4, „Eingewachsener Nagel einfach erklärt – neue Version #Shorts“) | Rz96bR03I3s | https://www.youtube.com/shorts/Rz96bR03I3s – öffentlich; Original 9TBoiTQ6eWM ist gelöscht, Titel aus lernprotokoll.md; Tags aus Caption-Hashtags + shorts (Original-Tags unbekannt) | |
 | 03.12.2026 18:32 | Reel (media/2026-12-03_reel-nova-pro.mp4, RUCK Nova Pro, Werbung · Markennennung) | 18118875926026146 | https://www.instagram.com/reel/DgfrDlqOzku/ – Caption inkl. Hashtags vollständig
 | 03.12.2026 18:33 | YouTube Short (media/2026-12-03_reel-nova-pro.mp4, „Brummt da was? Mein Lieblingsgerät: RUCK Nova Pro #Shorts“) | 78A6ZWV0uqg | https://www.youtube.com/shorts/78A6ZWV0uqg – öffentlich |
+| 03.12.2026 18:33 | Reel „Öl ins Fußbad“ (nicht aus diesem Repo; geplante Reihe „Post 1/9“ einer anderen Sitzung) | 18356560294264300 | https://www.instagram.com/reel/DgfrJKSCMrp/ – nachgetragen bei der Auswertung 04.12.; Caption mit Emojis und Du-Ansprache. YouTube-Short dazu: de7Rtnape3c |
 
 ## Fehler
 
@@ -41,6 +42,9 @@
 | 26./27.11.2026 | Karussells „Behandlungsablauf“, „Rissige Fersen“, Story „Podologie oder Fußpflege“ (KW48) | nie eingeplant (Freigabe fehlte, siehe 23.11.) | nicht veröffentlicht, daher keine Wiederholung: eingeplant für Sa 28.11., Mo 30.11. (Karussells) und Sa 28.11. (Story) |
 | 27.11.2026 | Einplanen der Posting-Aufträge KW49 (5 Aufgaben) | create_trigger aus der Wochenauswertung heraus ohne Freigabe nicht erlaubt (wie am 23.11.) | Texte, Medien und fertige Auftragstexte liegen bereit (strategie/wochenplan-kw49.md); Sergej muss das Einplanen per Antwort in der Sitzung freigeben. Grundproblem: Die Wochenauswertung kann selbst nie einplanen |
 | 27.11.2026 | YouTube Shorts 9TBoiTQ6eWM und OcgAvem9EjE | Uploads-Playlist zeigt beide als „Deleted video“, Video-API liefert keine Daten | Prüfung 27.11. nachmittags: Kanal zeigt 0 Videos, öffentliche Seite nur „Video nicht verfügbar“ (kein Hinweis auf Richtlinienverstoß), Kanal-Status öffentlich und in Ordnung. Spricht eher für Löschen im Konto als für eine Sperre durch YouTube; Sergej klärt, ob er sie selbst gelöscht hat bzw. ob YouTube eine E-Mail geschickt hat. Die eingeplanten Reels laden weiter auch auf YouTube hoch |
+| 30.11./04.12.2026 | Karussells „Rissige Fersen“, „Instrumentenaufbereitung“, Story „Verordnung“ (KW49) | nie eingeplant (Freigabe fehlte, siehe 27.11.) | nicht veröffentlicht, daher keine Wiederholung: eingeplant für So 06.12., Mi 09.12. (Karussells) und Mo 07.12. (Story) |
+| 04.12.2026 | Doppelte Reel-Reihe | Zweite Reihe geplanter Reels („Post 1/9“–„Post 9/9“, angelegt 01.12. in anderer Sitzung) postet 18:30 an denselben Tagen wie die Reihe aus diesem Repo | 03.12. erschienen bereits zwei Reels (Nova Pro + Öl ins Fußbad). Konflikte am 05., 08., 10.12. Nicht verändert, Sergej entscheidet |
+| 04.12.2026 | YouTube Shorts Ace5s42n3Ms, 8dknea0pKqE, Rz96bR03I3s, 78A6ZWV0uqg | als „Deleted video“ gelistet | Alle Shorts aus diesem Repo sind gelöscht, auch Nova Pro vom Vortag. Online ist nur de7Rtnape3c (Winter-Fußbad, andere Reihe) |
 
 ## Auswertung KW47 (23.11.2026)
 
@@ -150,3 +154,62 @@ Tägliche Reichweite (Pazifik-Tag): 20.–22.11. je 1 · 23.11. (Karussell 18:42
 ## Musik (03.12.)
 Reels 6-8 mit CC0-Musik unterlegt (leise, Ducking unter der Stimme). Quelle: github.com/uncle-sheepsky/duru-ai-cc0-bgm (CC0 1.0, keine Nennung nötig).
 Reel 5: duru-zoneout-02-nosebubble-polka, Reel 6: duru-zoneout-01-melty-afternoon, Reel 7: duru-zoneout-12-hophop-slip-jig, Reel 8: duru-zoneout-06-sleepy-bossa.
+
+## Auswertung KW49 (04.12.2026)
+
+Zeitraum 27.11.–03.12.2026 (Europe/Berlin; Instagram rechnet Tageswerte in Pazifikzeit, Tagesgrenzen ca. 09:00 Uhr MEZ). Vergleich mit der Vorwoche KW48 (20.–26.11.) und der Ausgangslage KW46 (09.–15.11.). Quelle: Instagram Graph API und YouTube Data API über Composio, nur zurückgegebene Werte.
+
+### Konto
+
+| Kennzahl | KW46 (Ausgangslage) | KW48 (Vorwoche) | KW49 | Veränderung zur Vorwoche |
+|---|---|---|---|---|
+| Erreichte Konten | 106 | 207 | 883 | +676 (gut 4-fach) |
+| Aufrufe (views) | 302 | 409 | 1.425 | +1.016 (3,5-fach) |
+| Interagierende Konten | 2 | 3 | 7 | +4 |
+| Interaktionen gesamt | 6 | 5 | 22 | +17 |
+| Speichern | 0 | 0 | 0 | 0 |
+| Teilen | 1 | 1 | 7 | +6 |
+| Profilaufrufe | 2 | 4 | 7 | +3 |
+| Website-Klicks | 1 | 0 | 0 | 0 |
+| Profil-Link-Taps | 0 | 0 | 0 | 0 |
+| Follows/Unfollows | 2 | nicht verfügbar | nicht verfügbar (leerer Wert) | – |
+| Follower gesamt | nicht erfasst | 102 | 102 (04.12.) | 0 |
+| Beiträge gesamt | nicht erfasst | 83 | 89 (04.12.) | +6 |
+
+Tägliche Reichweite (Pazifik-Tag, Ende 09:00 MEZ): 27.11. 220 · 28.11. 60 · 29.11. 242 · 30.11. 60 · 01.12. 71 · 02.12. 199 · 03.12. 299. Tage ohne neuen Beitrag (30.11.) fallen auf ca. 60.
+
+### Beitrags-Rangliste (Lifetime-Werte, Stand 04.12. ca. 10 Uhr)
+
+Sortiert nach (Speichern+Teilen)/Reichweite, dann Reichweite. Achtung: Jeder Beitrag hat genau 1 Teilen und 0 Speichern – die Quote misst damit nur die Kehrseite der Reichweite und ist nicht aussagekräftig. Die Reichweite ist der brauchbarere Maßstab.
+
+| Rang | Beitrag | Säule / Format | Reichweite | Aufrufe | Speichern | Teilen | (Sp.+Te.)/Reichweite | Likes | Kommentare | Sonstiges |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 28.11. Karussell Behandlungsablauf | 1 · Text-Karussell | 95 | 137 | 0 | 1 | 1,1 % | 1 | 0 | 1 Profilbesuch, Sa 20:31 (Zeit-Test) |
+| 2 | 01.12. Reel Insulin (kindgerecht) | 3 · Comic-Reel 59,3 s | 103 | 123 | 0 | 1 | 1,0 % | 1 | 0 | Ø 5,6 s (9 %), Di 18:31 |
+| 3 | 03.12. Reel Öl ins Fußbad (andere Reihe) | – · 3D-Cartoon-Reel ca. 54 s | 146 | 162 | 0 | 1 | 0,7 % | 0 | 0 | Ø 6,6 s (ca. 12 %), Do 18:33 |
+| 4 | 03.12. Reel RUCK Nova Pro | 1 · 3D-Cartoon-Reel 30,2 s | 151 | 161 | 0 | 1 | 0,7 % | 1 | 0 | Ø 4,4 s (14 %), Do 18:32 |
+| 5 | 02.12. Reel Eingewachsener Nagel (neue Version) | 2 · Comic-Reel 32,4 s | 176 | 192 | 0 | 1 | 0,6 % | 1 | 0 | Ø 4,9 s (15 %), Mi 18:31 |
+| 6 | 27.11. Reel Hühnerauge | 2 · Comic-Reel 32,1 s | 236 | 266 | 0 | 1 | 0,4 % | 2 | 0 | Ø 5,1 s (16 %), Fr 09:24 (verspätet) |
+| 7 | 29.11. Reel Stein im Schuh | 3 · Comic-Reel 32,7 s | 275 | 297 | 0 | 1 | 0,4 % | 0 | 0 | Ø 4,1 s (13 %), So 18:31 |
+| – | 28.11. Story Podologie oder Fußpflege | 1 · Text-Story | nicht verfügbar | – | – | – | – | – | – | Insights nach Ablauf nicht abrufbar |
+
+Nach Reichweite: bester Beitrag Stein im Schuh (275), schwächster Karussell Behandlungsablauf (95) und Insulin-Reel (103, längstes Reel).
+
+YouTube: Alle Shorts dieser Reihe (29.11. Ace5s42n3Ms, 01.12. 8dknea0pKqE, 02.12. Rz96bR03I3s, 03.12. 78A6ZWV0uqg) sind als „Deleted video“ gelistet, Statistik nicht verfügbar. Einziges öffentliches Video: de7Rtnape3c „Das perfekte Winter-Fußbad“ (andere Reihe, 03.12., 54 s) mit 842 Aufrufen, 10 Likes, 0 Kommentaren – mehr als jedes Instagram-Reel.
+
+online_followers (7 Tage, Annahme Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 09 Uhr 24 · 13 Uhr 23 · 18 Uhr 22 · 19 Uhr 21 · 20 Uhr 21 · 21 Uhr 25 · 22 Uhr 21; nachts 2–8. Zwischen 8 und 22 Uhr praktisch flach (ca. 17–25 von 102 Followern).
+
+### Erkenntnisse (Stand KW49, n = 11 Feed-Beiträge seit Start – weiter vorläufig)
+1. **Kontinuität vor allem anderen.** Bestätigt zum dritten Mal: 6 Reels + 1 Karussell in 7 Tagen = 883 Konten (Vorwoche 207). Tage ohne Beitrag fallen sofort auf ca. 60.
+2. **Reels bringen die Reichweite, Karussells kaum.** Bestätigt: Reels 103–275 Konten, Karussell 95. Karussells bleiben Ergänzung an reel-freien Tagen, nicht Hauptformat.
+3. **Kürzer ist Pflicht.** Geschärft: Alle Reels werden nur 4–7 s geschaut (9–16 %). Das längste Reel (Insulin, 59 s) hatte die schwächste Reel-Reichweite. Neue Reels unter 20 s, Kernaussage in den ersten 2 s.
+4. **Reichweite wird nicht zu Followern, Speichern oder Klicks.** Neu: Follower seit drei Wochen 102, Speichern 0, Website-Klicks 0; das eine Teilen pro Beitrag stammt vermutlich aus dem eigenen Umfeld. Test KW50: Folgen-Aufforderung in jeder Caption und Kommentar-Frage (der Test aus KW49 lief nicht, das Karussell wurde nie veröffentlicht).
+5. **Posting-Zeit: kein klarer Unterschied.** online_followers ist tagsüber flach; das Reel um 09:24 erreichte 236 Konten, ähnlich wie 18:30-Reels. Reels bleiben 18:30, Karussells/Stories 20:30/20:35 als Test eine weitere Woche (in KW49 lief nur ein Karussell). (geschärft, Datenbasis klein)
+
+### Entscheidungen für KW50 (Sa 05.12.–Fr 11.12.)
+- Zeit: Reels 18:30 (bereits eingeplant), Karussells 20:30, Stories 20:35 (Test fortgesetzt).
+- Formate: 3 eingeplante Reels (05., 08., 10.12.) + 3 Karussells (06., 09., 11.12.) + 2 Stories (07., 11.12.). Kein neues Reel (Woche ist mit Reels voll, siehe Konflikt), kein Hygiene-Reel (keine Clips).
+- Säulen: Karussells 2 (Rissige Fersen, nachgeholt), 4 (Instrumente, nachgeholt), 1 (geschützte Berufsbezeichnung, neu); Stories 5 (Verordnung, nachgeholt) und 1 (Teaser zum neuen Karussell); Reels 2, 2, 3.
+- Alle neuen und nachgeholten Captions mit Folgen-Aufforderung; Kommentar-Frage in zwei Karussells.
+- Prozess: Diese Auswertung plant die Beiträge direkt ein (create_trigger). Klappt das wieder nicht, Sergej um Freigabe bitten.
+- Offen bei Sergej: doppelte Reel-Reihe am 05., 08., 10.12. und gelöschte YouTube-Shorts.
