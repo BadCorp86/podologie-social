@@ -45,6 +45,7 @@
 | 30.11./04.12.2026 | Karussells „Rissige Fersen“, „Instrumentenaufbereitung“, Story „Verordnung“ (KW49) | nie eingeplant (Freigabe fehlte, siehe 27.11.) | nicht veröffentlicht, daher keine Wiederholung: eingeplant für So 06.12., Mi 09.12. (Karussells) und Mo 07.12. (Story) |
 | 04.12.2026 | Doppelte Reel-Reihe | Zweite Reihe geplanter Reels („Post 1/9“–„Post 9/9“, angelegt 01.12. in anderer Sitzung) postet 18:30 an denselben Tagen wie die Reihe aus diesem Repo | 03.12. erschienen bereits zwei Reels (Nova Pro + Öl ins Fußbad). Konflikte am 05., 08., 10.12. Nicht verändert, Sergej entscheidet |
 | 04.12.2026 | YouTube Shorts Ace5s42n3Ms, 8dknea0pKqE, Rz96bR03I3s, 78A6ZWV0uqg | als „Deleted video“ gelistet | Alle Shorts aus diesem Repo sind gelöscht, auch Nova Pro vom Vortag. Online ist nur de7Rtnape3c (Winter-Fußbad, andere Reihe) |
+| 04.12.2026 | Einplanen der Posting-Aufträge KW50 (5 Aufgaben) | create_trigger aus der Wochenauswertung heraus ohne Freigabe nicht erlaubt (wie 23.11. und 27.11.) | Auftragstexte fertig in strategie/auftraege-kw50/, Medien online geprüft (22 URLs, HTTP 200). Sergej muss das Einplanen per Antwort in der Sitzung freigeben |
 
 ## Auswertung KW47 (23.11.2026)
 
@@ -211,5 +212,5 @@ online_followers (7 Tage, Annahme Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 09
 - Formate: 3 eingeplante Reels (05., 08., 10.12.) + 3 Karussells (06., 09., 11.12.) + 2 Stories (07., 11.12.). Kein neues Reel (Woche ist mit Reels voll, siehe Konflikt), kein Hygiene-Reel (keine Clips).
 - Säulen: Karussells 2 (Rissige Fersen, nachgeholt), 4 (Instrumente, nachgeholt), 1 (geschützte Berufsbezeichnung, neu); Stories 5 (Verordnung, nachgeholt) und 1 (Teaser zum neuen Karussell); Reels 2, 2, 3.
 - Alle neuen und nachgeholten Captions mit Folgen-Aufforderung; Kommentar-Frage in zwei Karussells.
-- Prozess: Diese Auswertung plant die Beiträge direkt ein (create_trigger). Klappt das wieder nicht, Sergej um Freigabe bitten.
+- Prozess: Einplanen per create_trigger am 04.12. erneut abgelehnt (geplante Aufgabe darf ohne Freigabe in einer Antwort keine Aufgaben anlegen). Fertige Auftragstexte liegen in strategie/auftraege-kw50/; Sergej muss per Antwort in der Sitzung freigeben.
 - Offen bei Sergej: doppelte Reel-Reihe am 05., 08., 10.12. und gelöschte YouTube-Shorts.

@@ -4,13 +4,13 @@
 | Tag | Uhrzeit | Format | Säule | Thema | Status |
 |---|---|---|---|---|---|
 | Sa 05.12. | 18:30 | Reel | 2 · Früh erkannt | Nagelspange (Werbung · Markennennung) | war schon eingeplant |
-| So 06.12. | 20:30 | Karussell | 2 · Früh erkannt (Saison) | Rissige Fersen im Winter (nie veröffentlicht, nachgeholt) | eingeplant 04.12. |
-| Mo 07.12. | 20:30 | Story | 5 · Weg in die Praxis | Sie haben eine Verordnung? (nie veröffentlicht, nachgeholt) | eingeplant 04.12. |
+| So 06.12. | 20:30 | Karussell | 2 · Früh erkannt (Saison) | Rissige Fersen im Winter (nie veröffentlicht, nachgeholt) | bereit, Einplanung wartet auf Freigabe |
+| Mo 07.12. | 20:30 | Story | 5 · Weg in die Praxis | Sie haben eine Verordnung? (nie veröffentlicht, nachgeholt) | bereit, Einplanung wartet auf Freigabe |
 | Di 08.12. | 18:30 | Reel | 2 · Früh erkannt | Juckt es zwischen den Zehen (Werbung · Markennennung) | war schon eingeplant |
-| Mi 09.12. | 20:30 | Karussell | 4 · Hygiene | Was passiert mit den Instrumenten nach Ihrer Behandlung? (nie veröffentlicht, nachgeholt) | eingeplant 04.12. |
+| Mi 09.12. | 20:30 | Karussell | 4 · Hygiene | Was passiert mit den Instrumenten nach Ihrer Behandlung? (nie veröffentlicht, nachgeholt) | bereit, Einplanung wartet auf Freigabe |
 | Do 10.12. | 18:30 | Reel | 3 · Diabetischer Fuß | Diabetes-Check (Werbung · Markennennung) | war schon eingeplant |
-| Fr 11.12. | 20:30 | Karussell | 1 · Podologie ist Medizin | „Podologe“ ist eine geschützte Berufsbezeichnung (neu) | eingeplant 04.12. |
-| Fr 11.12. | 20:35 | Story | 1 · Podologie ist Medizin | Darf sich jeder Podologe nennen? (neu) | eingeplant 04.12. |
+| Fr 11.12. | 20:30 | Karussell | 1 · Podologie ist Medizin | „Podologe“ ist eine geschützte Berufsbezeichnung (neu) | bereit, Einplanung wartet auf Freigabe |
+| Fr 11.12. | 20:35 | Story | 1 · Podologie ist Medizin | Darf sich jeder Podologe nennen? (neu) | bereit, Einplanung wartet auf Freigabe |
 
 **Achtung Konflikt (nicht von dieser Auswertung angelegt):** Eine zweite Reihe geplanter Reels („Post 2/9“ bis „Post 9/9“, angelegt 01.12. in einer anderen Sitzung) postet ebenfalls um 18:30: 05.12. Verbrühung, 08.12. Creme oder Schaum, 10.12. Fußpilz, 12.12. Urea, 15./17./19./22.12. weitere. Am 05., 08. und 10.12. träfen damit zwei Reels zur selben Minute aufeinander. Nicht verändert, Entscheidung liegt bei Sergej.
 
