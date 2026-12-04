@@ -214,3 +214,11 @@ online_followers (7 Tage, Annahme Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 09
 - Alle neuen und nachgeholten Captions mit Folgen-Aufforderung; Kommentar-Frage in zwei Karussells.
 - Prozess: Einplanen per create_trigger am 04.12. erneut abgelehnt (geplante Aufgabe darf ohne Freigabe in einer Antwort keine Aufgaben anlegen). Fertige Auftragstexte liegen in strategie/auftraege-kw50/; Sergej muss per Antwort in der Sitzung freigeben.
 - Offen bei Sergej: doppelte Reel-Reihe am 05., 08., 10.12. und gelöschte YouTube-Shorts.
+
+### Nachtrag 04.12.2026 (Analyse auf Sergejs Wunsch): Wen erreichen wir?
+- Reichweite 27.11.–03.12.: 838 von 883 Konten sind Nicht-Follower (95 %), nur 39 der 102 Follower wurden erreicht.
+- Erreichte Konten (Monat): Mönchengladbach 44, danach Berlin 18, Wien 11, München 9, Hamburg 8 – überwiegend nicht lokal. Alter: 25–34: 153, 18–24: 114, 35–44: 95, 13–17: 51, 45+: 66.
+- Follower: Mönchengladbach 30, Viersen 5; Alter 35–44: 41, 45–54: 20, 55+: 21; 48 % Frauen.
+- Aufrufe nach Format: Reels 1.218, Karussells 150, Stories 55.
+- Zum Vergleich ältere Beiträge mit echten Praxisfotos (Mai 2026): 380–387 Konten, 16–17 Likes, 2 Kommentare – deutlich mehr Interaktion als die animierten Reels (0–2 Likes).
+- Erkenntnis 6 (neu): **Reichweite trifft noch nicht die Zielgruppe.** Die kindgerechten Du-Reels erreichen vor allem junge, überregionale Nutzer; Zielgruppe sind 35+, Diabetiker und Angehörige in Mönchengladbach. Lokalen Bezug (Mönchengladbach im Bild und in der ersten Zeile), Sie-Ansprache, echte Praxisbilder und Collab-Beiträge mit @wohlgefuehl_bei_s.wilt bevorzugen.
