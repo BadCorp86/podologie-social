@@ -30,6 +30,8 @@
 | 03.12.2026 18:32 | Reel (media/2026-12-03_reel-nova-pro.mp4, RUCK Nova Pro, Werbung · Markennennung) | 18118875926026146 | https://www.instagram.com/reel/DgfrDlqOzku/ – Caption inkl. Hashtags vollständig
 | 03.12.2026 18:33 | YouTube Short (media/2026-12-03_reel-nova-pro.mp4, „Brummt da was? Mein Lieblingsgerät: RUCK Nova Pro #Shorts“) | 78A6ZWV0uqg | https://www.youtube.com/shorts/78A6ZWV0uqg – öffentlich |
 | 03.12.2026 18:33 | Reel „Öl ins Fußbad“ (nicht aus diesem Repo; geplante Reihe „Post 1/9“ einer anderen Sitzung) | 18356560294264300 | https://www.instagram.com/reel/DgfrJKSCMrp/ – nachgetragen bei der Auswertung 04.12.; Caption mit Emojis und Du-Ansprache. YouTube-Short dazu: de7Rtnape3c |
+| 05.12.2026 18:31 | Reel (media/2026-12-05_reel-nagelspange.mp4, Nagelspange, Werbung · Markennennung) | 18123014150077054 | https://www.instagram.com/reel/Dgk0gcaoN9I/ – Caption inkl. Hashtags vollständig |
+| 05.12.2026 18:33 | YouTube Short (media/2026-12-05_reel-nagelspange.mp4, „Eingewachsener Nagel ohne Schneiden? Die Nagelspange #Shorts“) | n6TzdQ2jg6g | https://www.youtube.com/shorts/n6TzdQ2jg6g |
 
 ## Fehler
 
