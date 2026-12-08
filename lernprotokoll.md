@@ -32,6 +32,8 @@
 | 03.12.2026 18:33 | Reel „Öl ins Fußbad“ (nicht aus diesem Repo; geplante Reihe „Post 1/9“ einer anderen Sitzung) | 18356560294264300 | https://www.instagram.com/reel/DgfrJKSCMrp/ – nachgetragen bei der Auswertung 04.12.; Caption mit Emojis und Du-Ansprache. YouTube-Short dazu: de7Rtnape3c |
 | 05.12.2026 18:31 | Reel (media/2026-12-05_reel-nagelspange.mp4, Nagelspange, Werbung · Markennennung) | 18123014150077054 | https://www.instagram.com/reel/Dgk0gcaoN9I/ – Caption inkl. Hashtags vollständig |
 | 05.12.2026 18:33 | YouTube Short (media/2026-12-05_reel-nagelspange.mp4, „Eingewachsener Nagel ohne Schneiden? Die Nagelspange #Shorts“) | n6TzdQ2jg6g | https://www.youtube.com/shorts/n6TzdQ2jg6g |
+| 08.12.2026 18:31 | Reel (media/2026-12-08_reel-pilzempfindlich.mp4, Juckt es zwischen den Zehen?, Werbung · Markennennung) | 18095510975225905 | https://www.instagram.com/reel/Dgsi6IztR6E/ – Caption inkl. Hashtags vollständig |
+| 08.12.2026 18:32 | YouTube Short (media/2026-12-08_reel-pilzempfindlich.mp4, „Juckt es zwischen den Zehen? Das hilft deiner Haut #Shorts“) | DAup_DkuhRQ | https://www.youtube.com/shorts/DAup_DkuhRQ |
 
 ## Fehler
 
@@ -48,6 +50,7 @@
 | 04.12.2026 | Doppelte Reel-Reihe | Zweite Reihe geplanter Reels („Post 1/9“–„Post 9/9“, angelegt 01.12. in anderer Sitzung) postet 18:30 an denselben Tagen wie die Reihe aus diesem Repo | 03.12. erschienen bereits zwei Reels (Nova Pro + Öl ins Fußbad). Konflikte am 05., 08., 10.12. Nicht verändert, Sergej entscheidet |
 | 04.12.2026 | YouTube Shorts Ace5s42n3Ms, 8dknea0pKqE, Rz96bR03I3s, 78A6ZWV0uqg | als „Deleted video“ gelistet | Alle Shorts aus diesem Repo sind gelöscht, auch Nova Pro vom Vortag. Online ist nur de7Rtnape3c (Winter-Fußbad, andere Reihe) |
 | 04.12.2026 | Einplanen der Posting-Aufträge KW50 (5 Aufgaben) | create_trigger aus der Wochenauswertung heraus ohne Freigabe nicht erlaubt (wie 23.11. und 27.11.) | Auftragstexte fertig in strategie/auftraege-kw50/, Medien online geprüft (22 URLs, HTTP 200). Sergej muss das Einplanen per Antwort in der Sitzung freigeben |
+| 08.12.2026 | YouTube Doppelpost-Check (YOUTUBE_LIST_CHANNEL_VIDEOS, mine und channelId) | HTTP 403 Access forbidden | Check nicht möglich; Upload selbst klappte. Instagram-Check unauffällig, kein früherer Lauf am 08.12. |
 
 ## Auswertung KW47 (23.11.2026)
 
