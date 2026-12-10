@@ -34,6 +34,8 @@
 | 05.12.2026 18:33 | YouTube Short (media/2026-12-05_reel-nagelspange.mp4, „Eingewachsener Nagel ohne Schneiden? Die Nagelspange #Shorts“) | n6TzdQ2jg6g | https://www.youtube.com/shorts/n6TzdQ2jg6g |
 | 08.12.2026 18:31 | Reel (media/2026-12-08_reel-pilzempfindlich.mp4, Juckt es zwischen den Zehen?, Werbung · Markennennung) | 18095510975225905 | https://www.instagram.com/reel/Dgsi6IztR6E/ – Caption inkl. Hashtags vollständig |
 | 08.12.2026 18:32 | YouTube Short (media/2026-12-08_reel-pilzempfindlich.mp4, „Juckt es zwischen den Zehen? Das hilft deiner Haut #Shorts“) | DAup_DkuhRQ | https://www.youtube.com/shorts/DAup_DkuhRQ |
+| 10.12.2026 18:31 | Reel (media/2026-12-10_reel-diabetes-check.mp4, Diabetes-Check, Werbung · Markennennung) | 18200463142399970 | https://www.instagram.com/reel/DgxshqjKRs9/ – Caption inkl. Hashtags vollständig |
+| 10.12.2026 18:32 | YouTube Short (media/2026-12-10_reel-diabetes-check.mp4, „Diabetes und Füße: 1 Minute pro Tag #Shorts“) | hB8yAaCQ334 | https://www.youtube.com/shorts/hB8yAaCQ334 |
 
 ## Fehler
 
