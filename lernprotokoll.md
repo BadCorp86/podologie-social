@@ -53,6 +53,9 @@
 | 04.12.2026 | YouTube Shorts Ace5s42n3Ms, 8dknea0pKqE, Rz96bR03I3s, 78A6ZWV0uqg | als „Deleted video“ gelistet | Alle Shorts aus diesem Repo sind gelöscht, auch Nova Pro vom Vortag. Online ist nur de7Rtnape3c (Winter-Fußbad, andere Reihe) |
 | 04.12.2026 | Einplanen der Posting-Aufträge KW50 (5 Aufgaben) | create_trigger aus der Wochenauswertung heraus ohne Freigabe nicht erlaubt (wie 23.11. und 27.11.) | Auftragstexte fertig in strategie/auftraege-kw50/, Medien online geprüft (22 URLs, HTTP 200). Sergej muss das Einplanen per Antwort in der Sitzung freigeben |
 | 08.12.2026 | YouTube Doppelpost-Check (YOUTUBE_LIST_CHANNEL_VIDEOS, mine und channelId) | HTTP 403 Access forbidden | Check nicht möglich; Upload selbst klappte. Instagram-Check unauffällig, kein früherer Lauf am 08.12. |
+| 05.–11.12.2026 | Karussells „Rissige Fersen“, „Instrumente“, „Geschützte Berufsbezeichnung“, Stories „Verordnung“, „Darf sich jeder Podologe nennen?“ (KW50) | nie eingeplant (Freigabe fehlte, siehe 04.12.) | nicht veröffentlicht. Neu terminiert für KW51: 13.12., 14.12., 16.12. (Karussell + Story), 18.12.; Auftragstexte in strategie/auftraege-kw51/ |
+| 11.12.2026 | Einplanen der Posting-Aufträge KW51 (5 Aufgaben) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (4. Woche in Folge) | Nichts eingeplant. Sergej muss per Antwort in dieser Sitzung freigeben oder die Aufgaben selbst anlegen |
+| 11.12.2026 | YouTube Shorts n6TzdQ2jg6g (05.12.), DAup_DkuhRQ (08.12.), hB8yAaCQ334 (10.12.) | als „Deleted video“ gelistet | Wie in den Vorwochen: alle Shorts dieser Reihe gelöscht, die Shorts der anderen Reihe (Gt9Rk-1laIc, 3IYDyFQfd3E, UJZ3wKa6_r8) sind online. Doppelte Uploads zur selben Minute sind die naheliegende Ursache; Klärung bei Sergej |
 
 ## Auswertung KW47 (23.11.2026)
 
@@ -229,3 +232,66 @@ online_followers (7 Tage, Annahme Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 09
 - Aufrufe nach Format: Reels 1.218, Karussells 150, Stories 55.
 - Zum Vergleich ältere Beiträge mit echten Praxisfotos (Mai 2026): 380–387 Konten, 16–17 Likes, 2 Kommentare – deutlich mehr Interaktion als die animierten Reels (0–2 Likes).
 - Erkenntnis 6 (neu): **Reichweite trifft noch nicht die Zielgruppe.** Die kindgerechten Du-Reels erreichen vor allem junge, überregionale Nutzer; Zielgruppe sind 35+, Diabetiker und Angehörige in Mönchengladbach. Lokalen Bezug (Mönchengladbach im Bild und in der ersten Zeile), Sie-Ansprache, echte Praxisbilder und Collab-Beiträge mit @wohlgefuehl_bei_s.wilt bevorzugen.
+
+## Auswertung KW50 (11.12.2026)
+
+Zeitraum 04.–10.12.2026 (Europe/Berlin, since/until 04.12. 00:00 bis 11.12. 00:00 MEZ). Vergleich mit der Vorwoche KW49 (27.11.–03.12.) und der Ausgangslage KW46 (09.–15.11.). Quelle: Instagram Graph API und YouTube Data API über Composio, nur zurückgegebene Werte. Beitragswerte sind Lifetime-Werte, Stand 11.12. ca. 10 Uhr (das Reel vom 10.12. ist erst gut 16 Stunden alt).
+
+### Konto
+
+| Kennzahl | KW46 (Ausgangslage) | KW49 (Vorwoche) | KW50 | Veränderung zur Vorwoche |
+|---|---|---|---|---|
+| Erreichte Konten | 106 | 883 | 893 | +10 (+1 %) |
+| Aufrufe (views) | 302 | 1.425 | 1.436 | +11 (+1 %) |
+| Interagierende Konten | 2 | 7 | 7 | 0 |
+| Interaktionen gesamt | 6 | 22 | 62 | +40 (davon Likes 52) |
+| Speichern | 0 | 0 | 0 | 0 |
+| Teilen | 1 | 7 | 5 | -2 |
+| Kommentare | – | – | 0 | – |
+| Profilaufrufe | 2 | 7 | 10 | +3 |
+| Website-Klicks | 1 | 0 | 0 | 0 |
+| Profil-Link-Taps | 0 | 0 | 0 | 0 |
+| Follows/Unfollows | 2 | nicht verfügbar | nicht verfügbar (leerer Wert) | – |
+| Follower gesamt | nicht erfasst | 102 (04.12.) | 105 (11.12.) | +3 |
+| Beiträge gesamt | nicht erfasst | 89 (04.12.) | 95 (11.12.) | +6 |
+
+Reichweite nach Herkunft: 855 Nicht-Follower, 34 Follower (96 % Nicht-Follower).
+Tägliche Reichweite (Instagram-Tag ab ca. 09:00 MEZ): 04.12. 71 · 05.12. 343 (2 Reels) · 06.12. 31 · 07.12. 5 · 08.12. 299 (2 Reels) · 09.12. 80 · 10.12. 247 (2 Reels).
+
+Veröffentlicht: 6 Reels, alle 18:31–18:33, an drei Tagen je zwei Reels zur selben Minute (3 aus diesem Repo, 3 aus der anderen Reihe). Kein Karussell, keine Story – die fünf KW50-Beiträge wurden nie eingeplant (Freigabe fehlte).
+
+### Beitrags-Rangliste (Lifetime, Stand 11.12. ca. 10 Uhr)
+
+Sortiert nach (Speichern+Teilen)/Reichweite, dann Reichweite. Wie in KW49: Jeder Beitrag hat 0 Speichern und 0 oder 1 Teilen, die Quote ist daher kaum aussagekräftig; Reichweite und Wiedergabedauer sind die brauchbareren Maßstäbe.
+
+| Rang | Beitrag | Reihe / Säule / Format | Reichweite | Aufrufe | Speichern | Teilen | (Sp.+Te.)/Reichweite | Likes | Kommentare | Ø Wiedergabe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 10.12. Fußpilz vorbeugen, 4 Gewohnheiten | andere Reihe · 3D-Reel (YouTube-Fassung 39 s) | 146 | 166 | 0 | 1 | 0,7 % | 0 | 0 | 4,2 s |
+| 2 | 08.12. Juckt es zwischen den Zehen? (Werbung) | Repo · 2 · Reel 26,9 s | 158 | 176 | 0 | 1 | 0,6 % | 1 | 0 | 3,0 s (11 %) |
+| 3 | 05.12. Nagelspange (Werbung) | Repo · 2 · Reel 29,7 s | 257 | 295 | 0 | 1 | 0,4 % | 1 | 0 | 4,1 s (14 %) |
+| 4 | 08.12. Creme oder Schaum zwischen den Zehen | andere Reihe · 3D-Reel (YouTube 48 s) | 279 | 297 | 0 | 1 | 0,4 % | 3 | 0 | 6,8 s |
+| 5 | 05.12. Kalte Füße, Verbrühung bei Diabetes | andere Reihe · 3D-Reel (YouTube 38 s) | 121 | 134 | 0 | 0 | 0 % | 3 | 0 | 4,7 s |
+| 6 | 10.12. Diabetes-Check, 1 Minute pro Tag (Werbung) | Repo · 3 · Reel 28,3 s | 114 | 124 | 0 | 0 | 0 % | 1 | 0 | 3,7 s (13 %) |
+
+Nach Reichweite: bester Beitrag „Creme oder Schaum zwischen den Zehen“ (279, längste Wiedergabe 6,8 s, Einstieg mit direkter Frage), bester Beitrag aus diesem Repo Nagelspange (257). Schwächster: Diabetes-Check (114, noch jung) und Verbrühung (121).
+
+YouTube: Die drei Shorts aus diesem Repo (n6TzdQ2jg6g, DAup_DkuhRQ, hB8yAaCQ334) sind wieder als „Deleted video“ gelistet, Statistik nicht verfügbar. Shorts der anderen Reihe: Verbrühung 183 Aufrufe/2 Likes, Creme oder Schaum 964/4, Fußpilz 292/3 (nach 16 Stunden), Winter-Fußbad (03.12.) inzwischen 862/10. Kommentare jeweils 0. YouTube bringt pro Video ähnlich viele oder mehr Aufrufe als Instagram.
+
+online_followers (6 Tage, Annahme Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 07 Uhr 16 · 09 Uhr 22 · 13 Uhr 23 · 17 Uhr 21 · 18 Uhr 21 · 19 Uhr 24 · 20 Uhr 23 · 21 Uhr 23 · 22 Uhr 21 · 23 Uhr 15; nachts 3–8. Zwischen 8 und 22 Uhr weiter flach (20–24 von 105 Followern). Reichweite in den ersten Stunden nicht abrufbar.
+
+### Erkenntnisse (Stand KW50, n = 17 Feed-Beiträge seit Start – weiter vorläufig)
+1. **Kontinuität vor allem anderen – und sie scheitert am Einplanen.** Bestätigt zum vierten Mal: Tage ohne Beitrag fallen auf 5–80 Konten, Reel-Tage 247–343. Seit drei Wochen ist kein einziges Karussell und keine Story erschienen, weil die Wochenauswertung ohne Freigabe nichts einplanen darf. Das kostet mehr als jede inhaltliche Verbesserung. (geschärft)
+2. **Ein Reel pro Tag, Tage füllen statt doppeln.** Neu: Zwei Reels zur selben Minute brachten 247–343 Konten am Tag, kaum mehr als ein einzelnes Reel in KW49 (242–299). Die Woche blieb mit 893 Konten auf Vorwochenniveau (883), obwohl 6 Reels liefen. Freie Tage mit Karussell oder Story belegen statt zweites Reel. (neu)
+3. **Kürzer und mit direkter Frage einsteigen.** Bestätigt: Alle Reels werden 3–7 s geschaut (11–14 %). Am längsten gesehen wurde „Cremst du zwischen den Zehen?“ (6,8 s) – konkrete Frage aus dem Alltag in der ersten Sekunde. Die Repo-Reels (27–30 s) lagen noch über dem Ziel von unter 20 s. (geschärft)
+4. **Reichweite wird nicht zu Followern, Speichern oder Klicks – und trifft die Zielgruppe kaum.** Bestätigt: 96 % Nicht-Follower, +3 Follower in einer Woche, 0 Speichern, 0 Website-Klicks, 0 Kommentare. Likes stiegen auf 52. Weiter: Sie-Ansprache, lokaler Bezug, Folgen-Aufforderung, echte Praxisbilder (ersetzt Erkenntnis 6 aus dem Nachtrag 04.12.).
+5. **Posting-Zeit: kein Grund für eine Änderung.** online_followers ist von 8 bis 22 Uhr flach (Spitze 19 Uhr, Unterschiede von 2–3 Followern). Reels 18:30 bleiben. Der Test 20:30 für Karussells/Stories hat noch keinen einzigen Datenpunkt (nichts erschienen) und läuft weiter. (bestätigt, Datenbasis klein)
+
+Verworfen: Die Kommentar-Frage als Test (KW49/KW50) konnte nicht geprüft werden, weil die Karussells nie erschienen – bleibt in den nachgeholten Captions.
+
+### Entscheidungen für KW51 (Sa 12.12.–Fr 18.12.)
+- Reels: bereits von der anderen Reihe eingeplant – Sa 12.12. Urea, Di 15.12. Weiße Socken, Do 17.12. Pflege-Ranking (je 18:30). Kein zusätzliches Reel, kein zweites Reel am selben Tag.
+- Freie Tage belegen: So 13.12. Karussell Rissige Fersen (Säule 2, Saison), Mo 14.12. Story Verordnung (Säule 5), Mi 16.12. Karussell Geschützte Berufsbezeichnung (Säule 1) + Story-Teaser 20:35, Fr 18.12. Karussell Instrumente (Säule 4). Alle fünf sind fertig, geprüft und nie erschienen – daher keine Wiederholung.
+- Zeit: Reels 18:30, Karussells 20:30, Stories 20:30/20:35 (Test fortgesetzt).
+- Kein neues Reel, kein Hygiene-Reel (keine Clips in media/clips-hygiene/).
+- Prozess: Einplanen am 11.12. erneut abgelehnt. Auftragstexte in strategie/auftraege-kw51/, Medien online geprüft (22 URLs, HTTP 200). Sergej muss per Antwort in der Sitzung freigeben oder die geplanten Aufgaben selbst anlegen.
+- Offen bei Sergej: gelöschte YouTube-Shorts dieser Reihe; welche Reihe künftig die Reels stellt (die andere Reihe nutzt Du-Ansprache und Emojis, abweichend vom Brand-Profil).
