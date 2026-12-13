@@ -36,6 +36,7 @@
 | 08.12.2026 18:32 | YouTube Short (media/2026-12-08_reel-pilzempfindlich.mp4, „Juckt es zwischen den Zehen? Das hilft deiner Haut #Shorts“) | DAup_DkuhRQ | https://www.youtube.com/shorts/DAup_DkuhRQ |
 | 10.12.2026 18:31 | Reel (media/2026-12-10_reel-diabetes-check.mp4, Diabetes-Check, Werbung · Markennennung) | 18200463142399970 | https://www.instagram.com/reel/DgxshqjKRs9/ – Caption inkl. Hashtags vollständig |
 | 10.12.2026 18:32 | YouTube Short (media/2026-12-10_reel-diabetes-check.mp4, „Diabetes und Füße: 1 Minute pro Tag #Shorts“) | hB8yAaCQ334 | https://www.youtube.com/shorts/hB8yAaCQ334 |
+| 13.12.2026 20:31 | Karussell (media/2026-11-27_karussell/01–06.jpg, Rissige Fersen im Winter) | 18094668992244285 | https://www.instagram.com/p/Dg5opRnHU4K/ – Caption inkl. Hashtags vollständig |
 
 ## Fehler
 
