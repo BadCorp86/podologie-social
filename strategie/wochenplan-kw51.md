@@ -4,7 +4,7 @@
 | Tag | Uhrzeit | Format | Säule | Thema | Status |
 |---|---|---|---|---|---|
 | Sa 12.12. | 18:30 | Reel | – | Urea (andere Reihe, „Post 5/9“) | von anderer Sitzung eingeplant |
-| So 13.12. | 20:30 | Karussell | 2 · Früh erkannt (Saison) | Rissige Fersen im Winter (nie veröffentlicht) | bereit, Einplanung wartet auf Freigabe |
+| So 13.12. | 20:30 | Karussell | 2 · Früh erkannt (Saison) | Rissige Fersen im Winter (nie veröffentlicht) | eingeplant 13.12. (trig_015rCinA9zKmpWuFpW89ybcT) |
 | Mo 14.12. | 20:30 | Story | 5 · Weg in die Praxis | Sie haben eine Verordnung? (nie veröffentlicht) | bereit, Einplanung wartet auf Freigabe |
 | Di 15.12. | 18:30 | Reel | – | Weiße Socken (andere Reihe, „Post 6/9“) | von anderer Sitzung eingeplant |
 | Mi 16.12. | 20:30 | Karussell | 1 · Podologie ist Medizin | „Podologe“ ist eine geschützte Berufsbezeichnung (nie veröffentlicht) | bereit, Einplanung wartet auf Freigabe |
@@ -18,7 +18,7 @@
 
 **Prüfung:** Keine Emojis, Sie-Ansprache, keine Heilversprechen, keine Diagnosen, keine Preise/Rabatte, Pflicht-Hinweis bei Gesundheitsthemen, max. 5 Hashtags, Logo nicht nachgebaut, keine Markennennung. Grafiken am 11.12. erneut als Kontaktbogen angesehen (kein Überlauf, keine Tippfehler), alle 22 Medien-URLs HTTP 200. Die Story vom 16.12. verweist auf „heute im Feed“ und läuft deshalb am selben Tag wie das Karussell.
 
-**Einplanung:** Fertige Auftragstexte (Vorlage + HEUTIGER AUFTRAG) in strategie/auftraege-kw51/. create_trigger wurde am 11.12. abgelehnt (Freigabe nötig).
+**Einplanung:** Fertige Auftragstexte (Vorlage + HEUTIGER AUFTRAG) in strategie/auftraege-kw51/. create_trigger wurde am 11.12. abgelehnt (Freigabe nötig). Nach Sergejs Freigabe am 13.12. wurde nur der 13.12. angelegt; die übrigen vier Aufrufe liefen nicht durch und wurden danach erneut abgelehnt (Freigabe gilt nur unmittelbar in der Antwort-Runde).
 
 ---
 
