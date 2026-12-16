@@ -193,19 +193,19 @@ def R(slug, title, tag, bg, acc, scenes):
 
 REELS6 = [
  R("reel-9-pavk", "Was ist eine PAVK?", "Durchblutung der Beine", ("#FBE5E2", "#F3C3BD"), "#B5362B", [
-  ("p_0", "Was ist eine PAVK?", [CARD("Die PAVK ist eine Durchblutungsstörung in den Beinen.", "Die Pe A Fau Ka ist eine Durchblutungsstörung in den Beinen."), CARD("Die Blutgefäße sind verengt. So kommt weniger Blut in die Füße.")]),
+  ("p_0", "Was ist eine PAVK?", [CARD("Die PAVK ist eine Durchblutungsstörung in den Beinen.", "Die Peh Ah Fau Kah ist eine Durchblutungsstörung in den Beinen."), CARD("Die Blutgefäße sind verengt. So kommt weniger Blut in die Füße.")]),
   ("p_1", "Mögliche Anzeichen", [CARD("Kalte Füße, blasse Haut und Schmerzen beim Gehen können Hinweise sein."), CARD("Auch kleine Wunden heilen manchmal schlecht.")]),
   ("p_2", "Was ich bei dir sehe", [CARD("Ich schaue bei jeder Behandlung auf Haut, Nägel und Wärme der Füße."), CARD("Fällt mir etwas auf, schicke ich dich zur Ärztin oder zum Arzt.")]),
   ("p_3", "Was du tun kannst", [CARD("Bewegung, ein gesunder Lebensstil und ein täglicher Blick auf die Füße helfen."), CARD("Eine ärztliche Untersuchung ersetzt das nicht.")]),
   ("end", "", [CARD("Hast du Fragen? Ruf an oder schreib mir.")])]),
  R("reel-10-cvi", "Was ist eine CVI?", "Venen und Beine", ("#E3EEF8", "#BFD6EC"), "#2E6FA3", [
-  ("v_0", "Was ist eine CVI?", [CARD("CVI heißt chronisch venöse Insuffizienz.", "Tse Fau I heißt chronisch venöse Insuffizienz."), CARD("Die Venenklappen schließen nicht richtig. Das Blut staut sich in den Beinen.")]),
+  ("v_0", "Was ist eine CVI?", [CARD("CVI heißt chronisch venöse Insuffizienz.", "Zeh Fau I heißt chronisch venöse Insuffizienz."), CARD("Die Venenklappen schließen nicht richtig. Das Blut staut sich in den Beinen.")]),
   ("v_1", "Mögliche Anzeichen", [CARD("Schwere Beine, Schwellungen am Abend und Hautveränderungen können dazugehören."), CARD("Kleine Verletzungen heilen oft langsamer.")]),
   ("v_2", "Was dabei hilft", [CARD("Ärztinnen und Ärzte verordnen oft Kompressionsstrümpfe."), CARD("Ich pflege die Haut an den Füßen und achte auf Druckstellen.")]),
   ("v_3", "Gut für die Beine", [CARD("Beine zwischendurch hochlegen und sich viel bewegen kann guttun."), CARD("Bei neuen Beschwerden oder einer offenen Stelle bitte ärztlich abklären lassen.")]),
   ("end", "", [CARD("Ich berate dich gern in der Praxis.")])]),
  R("reel-11-copd", "Was ist eine COPD?", "Lunge und Behandlung", ("#E5EEF2", "#C2D7E0"), "#1F6F80", [
-  ("c_0", "Was ist eine COPD?", [CARD("COPD ist eine chronische Lungenerkrankung.", "Tse O Pe De ist eine chronische Lungenerkrankung."), CARD("Die Atemwege sind dauerhaft verengt. Das Atmen fällt schwerer.")]),
+  ("c_0", "Was ist eine COPD?", [CARD("COPD ist eine chronische Lungenerkrankung.", "Zeh Oh Peh Deh ist eine chronische Lungenerkrankung."), CARD("Die Atemwege sind dauerhaft verengt. Das Atmen fällt schwerer.")]),
   ("c_1", "Mögliche Anzeichen", [CARD("Husten, Atemnot bei Belastung und schnelles Ermüden sind typisch."), CARD("Das Wissen darüber hilft mir bei der Behandlung.")]),
   ("c_2", "Behandlung im Sitzen", [CARD("Wer schlecht Luft bekommt, behandle ich im Sitzen mit erhöhtem Oberkörper."), CARD("Flach liegen ist oft unangenehm.")]),
   ("c_3", "Mit Zeit und Pausen", [CARD("Sag mir einfach, wenn du eine Pause brauchst."), CARD("Wir arbeiten in deinem Tempo.")]),
