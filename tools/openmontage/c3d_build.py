@@ -155,6 +155,7 @@ tl.to(z.armR.rotation,{z:2.5,duration:0.35,yoyo:true,repeat:9,ease:'sine.inOut'}
 """
 
 def build(r):
+    global LIB
     wd = f"{OUT}/{r['slug']}"; hf = f"{wd}/hyperframes"
     if os.path.exists(hf): shutil.rmtree(hf)
     os.makedirs(f"{hf}/assets", exist_ok=True)
@@ -196,7 +197,7 @@ def build(r):
             ov = bub("OV_end", 650, 150, 300, 120, "Bis bald!", 62)
             inner = (f'<div id="{p}in" style="position:absolute;inset:0">{ov}'
                      f'<div id="{p}txt" style="position:absolute;left:70px;right:70px;top:880px;display:flex;flex-direction:column;gap:26px;color:{INK}">'
-                     f'<div style="font-family:Kalam;font-weight:700;font-size:56px;color:{acc}">Mein Favorit in der Praxis</div>'
+                     f'<div style="font-family:Kalam;font-weight:700;font-size:56px;color:{acc}">{r.get("endlabel","Mein Favorit in der Praxis")}</div>'
                      f'<div style="font-family:Bricolage;font-weight:800;font-size:96px;line-height:1.0;letter-spacing:-2px">{r["brand"]}</div>'
                      f'<div style="height:4px;background:{INK}33"></div>'
                      f'<div style="font-family:Bricolage;font-weight:800;font-size:70px">02161 / 69 80 580</div>'
@@ -250,7 +251,7 @@ body {{ margin:0; background:{c1}; }}
 <div class="dot" style="left:860px;top:1180px;width:200px;height:200px"></div>
 <div id="gl"></div>
 <div id="lower">PODOLOGIE WOHLGEFÜHL</div><div id="tagl">{r["tag"]}</div>
-<div id="ki">{KENN}</div></div>
+<div id="ki">{r.get("kenn", KENN)}</div></div>
 {"".join(clips)}{"".join(caps)}
 <audio id="narration" src="assets/narration.wav" data-start="0" data-duration="{total}" data-track-index="10" data-volume="1"></audio>
 </div>
