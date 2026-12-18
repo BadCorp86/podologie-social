@@ -58,6 +58,7 @@
 | 11.12.2026 | Einplanen der Posting-Aufträge KW51 (5 Aufgaben) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (4. Woche in Folge) | Nichts eingeplant. Sergej muss per Antwort in dieser Sitzung freigeben oder die Aufgaben selbst anlegen |
 | 13.12.2026 | Einplanen KW51 nach Freigabe „Freigabe KW51“ | Nur Karussell 13.12. angelegt (trig_015rCinA9zKmpWuFpW89ybcT); die vier parallelen Aufrufe (14.12., 16.12. 20:30/20:35, 18.12.) liefen nicht, Wiederholung nach 7 Std. abgelehnt (Freigabe abgelaufen) | Sergej muss erneut kurz antworten; dann die vier Aufgaben einzeln nacheinander anlegen |
 | 11.12.2026 | YouTube Shorts n6TzdQ2jg6g (05.12.), DAup_DkuhRQ (08.12.), hB8yAaCQ334 (10.12.) | als „Deleted video“ gelistet | Wie in den Vorwochen: alle Shorts dieser Reihe gelöscht, die Shorts der anderen Reihe (Gt9Rk-1laIc, 3IYDyFQfd3E, UJZ3wKa6_r8) sind online. Doppelte Uploads zur selben Minute sind die naheliegende Ursache; Klärung bei Sergej |
+| 18.12.2026 | Einplanen der Posting-Aufträge KW52 (3 Aufgaben) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (5. Woche in Folge) | Nichts eingeplant. Auftragstexte in strategie/auftraege-kw52/, Medien HTTP 200. Sergej muss per Antwort freigeben („Freigabe KW52“) oder die Aufgaben selbst anlegen |
 
 ## Auswertung KW47 (23.11.2026)
 
@@ -297,3 +298,63 @@ Verworfen: Die Kommentar-Frage als Test (KW49/KW50) konnte nicht geprüft werden
 - Kein neues Reel, kein Hygiene-Reel (keine Clips in media/clips-hygiene/).
 - Prozess: Einplanen am 11.12. erneut abgelehnt. Auftragstexte in strategie/auftraege-kw51/, Medien online geprüft (22 URLs, HTTP 200). Sergej muss per Antwort in der Sitzung freigeben oder die geplanten Aufgaben selbst anlegen.
 - Offen bei Sergej: gelöschte YouTube-Shorts dieser Reihe; welche Reihe künftig die Reels stellt (die andere Reihe nutzt Du-Ansprache und Emojis, abweichend vom Brand-Profil).
+
+## Auswertung KW51 (18.12.2026)
+
+Zeitraum 11.–17.12.2026 (Europe/Berlin, since/until 11.12. 00:00 bis 18.12. 00:00 MEZ). Vergleich mit der Vorwoche KW50 (04.–10.12.) und der Ausgangslage KW46 (09.–15.11.). Quelle: Instagram Graph API und YouTube Data API über Composio, nur zurückgegebene Werte. Beitragswerte Lifetime, Stand 18.12. ca. 10 Uhr (Reel 17.12. erst gut 15 Stunden alt).
+
+### Konto
+
+| Kennzahl | KW46 (Ausgangslage) | KW50 (Vorwoche) | KW51 | Veränderung zur Vorwoche |
+|---|---|---|---|---|
+| Erreichte Konten | 106 | 893 | 461 | -432 (-48 %) |
+| Aufrufe (views) | 302 | 1.436 | 773 | -663 (-46 %) |
+| Interagierende Konten | 2 | 7 | 3 | -4 |
+| Interaktionen gesamt | 6 | 62 | 7 | -55 |
+| Likes | – | 52 | 4 | -48 |
+| Speichern | 0 | 0 | 0 | 0 |
+| Teilen | 1 | 5 | 3 | -2 |
+| Kommentare | – | 0 | 0 | 0 |
+| Profilaufrufe | 2 | 10 | 7 | -3 |
+| Website-Klicks | 1 | 0 | 0 | 0 |
+| Profil-Link-Taps | 0 | 0 | 0 | 0 |
+| Follows/Unfollows | 2 | nicht verfügbar | nicht verfügbar (leerer Wert) | – |
+| Follower gesamt | nicht erfasst | 105 (11.12.) | 104 (18.12.) | -1 |
+| Beiträge gesamt | nicht erfasst | 95 (11.12.) | 99 (18.12.) | +4 |
+
+Reichweite nach Herkunft: 428 Nicht-Follower, 28 Follower (93 % Nicht-Follower).
+Tägliche Reichweite (Instagram-Tag ab ca. 09:00 MEZ): 11.12. 26 · 12.12. 156 (Reel) · 13.12. 52 (Karussell) · 14.12. 9 · 15.12. 180 (Reel) · 16.12. 24 · 17.12. 158 (Reel).
+
+Veröffentlicht: 3 Reels der anderen Reihe (Urea, Weiße Socken, Pflege-Ranking, je 18:31) und 1 Karussell (Rissige Fersen, 13.12. 20:31). Keine Story. Die vier übrigen KW51-Beiträge (Story Verordnung, Karussell Berufsbezeichnung + Story, Karussell Instrumente) wurden nie eingeplant (Freigabe lief ab, siehe Fehler 13.12.).
+
+### Beitrags-Rangliste (Lifetime, Stand 18.12. ca. 10 Uhr)
+
+| Rang | Beitrag | Reihe / Format | Reichweite | Aufrufe | Speichern | Teilen | (Sp.+Te.)/Reichweite | Likes | Kommentare | Ø Wiedergabe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 17.12. Bodylotion, Handcreme oder Fußcreme? (Ranking) | andere Reihe · 3D-Reel | 157 | 181 | 0 | 1 | 0,6 % | 1 | 0 | 7,8 s |
+| 2 | 12.12. Urea: Fluch oder Segen? | andere Reihe · 3D-Reel | 201 | 225 | 0 | 1 | 0,5 % | 0 | 0 | 4,7 s |
+| 3 | 15.12. Weiße Socken bei Diabetes | andere Reihe · 3D-Reel | 199 | 223 | 0 | 1 | 0,5 % | 0 | 0 | 4,7 s |
+| 4 | 13.12. Karussell Rissige Fersen (20:31) | Repo · 2 · Text-Karussell | 21 | 59 | 0 | 0 | 0 % | 1 | 0 | – |
+
+Nach Reichweite bester Beitrag Urea (201), nach Quote und Wiedergabedauer das Ranking-Reel (7,8 s, längste Wiedergabe seit Start, erst 15 Stunden alt). Schwächster Beitrag: Karussell Rissige Fersen (21 Konten). Stories: keine erschienen, nicht verfügbar.
+
+YouTube (Kanal: 2 Abonnenten, 15 Videos, 6.819 Aufrufe gesamt): Die am 04./11.12. als gelöscht gemeldeten Shorts dieser Reihe wurden am 17.12. neu hochgeladen (privat → Prüfung → öffentlich) und sind alle online: Hühnerauge 1.098 Aufrufe, Diabetes-Check 704, Nagelspange 405, Insulin 364, Nagel 362, Stein im Schuh 356, Juckt es 268, RUCK Nova Pro 2 (auffällig niedrig). Neu der Woche: Weiße Socken 766, Pflege-Ranking 325, Urea 106. Kommentare überall 0. Mehrere Shorts erreichen auf YouTube das 2- bis 5-Fache der Instagram-Reichweite.
+
+online_followers (7 Tage, Annahme Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 07 Uhr 18 · 09 Uhr 22 · 11 Uhr 24 · 15 Uhr 24 · 18 Uhr 20 · 19 Uhr 24 · 20 Uhr 25 · 21 Uhr 25 · 22 Uhr 23 · 23 Uhr 14; nachts 4–9. Weiter flach von 9 bis 22 Uhr (20–25 von 104 Followern).
+
+### Erkenntnisse (Stand KW51, n = 21 Feed-Beiträge seit Start – weiter vorläufig)
+1. **Kontinuität vor allem anderen – und sie scheitert am Einplanen.** Bestätigt zum fünften Mal: 4 Beiträge = 461 Konten (Vorwoche 6 Reels = 893), Tage ohne Beitrag 9–26 Konten. Von 5 fertigen KW51-Beiträgen erschien nur einer. (bestätigt)
+2. **Ein Reel pro Tag trägt die Reichweite, Karussells tragen sie nicht.** Bestätigt: Reels 157–201 Konten, Karussell 21. Karussells nur noch als Ergänzung an reel-freien Tagen. Folge: In Wochen, in denen andere Reihen täglich Reels liefern, plant die Wochenauswertung nur die Lücken. (geschärft)
+3. **Vergleichs- oder Ranking-Frage aus dem Alltag hält am längsten.** Geschärft: „Bodylotion, Handcreme oder Fußcreme?“ 7,8 s, „Creme oder Schaum zwischen den Zehen?“ 6,8 s (KW50) – alle anderen Reels 3–5 s. Neue Reels mit einer A-oder-B-Frage in der ersten Sekunde beginnen.
+4. **Reichweite wird nicht zu Followern, Speichern, Kommentaren oder Klicks.** Bestätigt: 93 % Nicht-Follower, Follower -1, 0 Speichern, 0 Kommentare, 0 Website-Klicks seit Wochen. Die Kommentar-Fragen in Captions haben bisher keinen einzigen Kommentar gebracht.
+5. **YouTube ist der zweite Reichweitenkanal.** Neu: Mit dem neuen Upload-Ablauf (privat hochladen, prüfen, dann öffentlich) bleiben die Shorts online, und viele holen dort mehr Aufrufe als auf Instagram. Jedes neue Reel auch als Short.
+
+Verworfen: Der Zeit-Test 20:30 für Karussells/Stories (seit KW49) hat in vier Wochen genau einen Datenpunkt geliefert (21 Konten) – keine Aussage möglich, Test beendet. online_followers bleibt tagsüber flach, 18:30 bleibt Standard.
+
+### Entscheidungen für KW52 (Sa 19.12.–Fr 25.12.)
+- Reels: täglich bereits durch andere Aufgaben belegt – Sa 19.12. Eingewachsene Nägel, So 20.12. Hygiene, Mo 21.12. Beratung, Di 22.12. Olivenöl Nägel, Mi 23.12. PAVK (je 18:30); Fr 25.12. 18:30 Collab-Karussell Kennenlernen von @wohlgefuehl_bei_s.wilt. Kein zusätzliches Reel, keinen zweiten Feed-Beitrag an diesen Tagen.
+- Einziger freier Tag Do 24.12.: Karussell „Podologe ist eine geschützte Berufsbezeichnung“ (Säule 1, nie veröffentlicht) um 11:00 plus Story-Teaser „Darf sich jeder Podologe nennen?“ 11:05. 11:00 ist ein Test für diesen einen Tag (Heiligabend-Abend ungünstig; online_followers um 11 Uhr gleich hoch wie um 18 Uhr) – unsicher, n = 1.
+- Mo 21.12. 20:30 Story „Sie haben eine Verordnung?“ (Säule 5, nie veröffentlicht) als Ergänzung zum Beratungs-Reel.
+- Damit nur 1 neuer Feed-Beitrag statt 3–4: Die Woche hat bereits 6 Reels und ein Collab-Karussell; ein zweiter Feed-Beitrag am selben Tag bringt laut KW50 kaum etwas.
+- Karussell „Instrumente“ zurückgestellt (Thema läuft am 20.12. im Hygiene-Reel), kein Hygiene-Reel aus Clips (keine Clips in media/clips-hygiene/).
+- Prozess: Einplanen am 18.12. erneut abgelehnt. Auftragstexte in strategie/auftraege-kw52/.
