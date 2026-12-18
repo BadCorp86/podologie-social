@@ -358,3 +358,5 @@ Verworfen: Der Zeit-Test 20:30 für Karussells/Stories (seit KW49) hat in vier W
 - Damit nur 1 neuer Feed-Beitrag statt 3–4: Die Woche hat bereits 6 Reels und ein Collab-Karussell; ein zweiter Feed-Beitrag am selben Tag bringt laut KW50 kaum etwas.
 - Karussell „Instrumente“ zurückgestellt (Thema läuft am 20.12. im Hygiene-Reel), kein Hygiene-Reel aus Clips (keine Clips in media/clips-hygiene/).
 - Prozess: Einplanen am 18.12. erneut abgelehnt. Auftragstexte in strategie/auftraege-kw52/.
+
+- 18.12.2026 18:31 (Auftrag Sergej vom 16.12.): Reel „Rheuma und die Füße“ veröffentlicht. Instagram https://www.instagram.com/reel/DhGS5kvhIhy/ · YouTube https://www.youtube.com/shorts/20Z31EPIp3c (privat hochgeladen, Verarbeitung und Dateigröße 13777277 Byte geprüft, dann öffentlich). Caption wortgleich geprüft, Hashtags in der Caption vorhanden.
