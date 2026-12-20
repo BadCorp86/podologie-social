@@ -37,6 +37,7 @@
 | 10.12.2026 18:31 | Reel (media/2026-12-10_reel-diabetes-check.mp4, Diabetes-Check, Werbung · Markennennung) | 18200463142399970 | https://www.instagram.com/reel/DgxshqjKRs9/ – Caption inkl. Hashtags vollständig |
 | 10.12.2026 18:32 | YouTube Short (media/2026-12-10_reel-diabetes-check.mp4, „Diabetes und Füße: 1 Minute pro Tag #Shorts“) | hB8yAaCQ334 | https://www.youtube.com/shorts/hB8yAaCQ334 |
 | 13.12.2026 20:31 | Karussell (media/2026-11-27_karussell/01–06.jpg, Rissige Fersen im Winter) | 18094668992244285 | https://www.instagram.com/p/Dg5opRnHU4K/ – Caption inkl. Hashtags vollständig |
+| 20.12.2026 18:32 | Reel „Hygiene in der Praxis“ (media/2026-12_gesundheit/reel-hygiene.mp4) + YouTube-Short | 18124151363006921 | https://www.instagram.com/reel/DhLces6RTIL/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/MujowFnBWvw – hochgeladen, verarbeitet (Größe 10191570 stimmt), aber noch PRIVAT: Umstellen auf öffentlich scheiterte an YouTube-Kontingent (403 quotaExceeded) |
 
 ## Fehler
 
@@ -59,6 +60,7 @@
 | 13.12.2026 | Einplanen KW51 nach Freigabe „Freigabe KW51“ | Nur Karussell 13.12. angelegt (trig_015rCinA9zKmpWuFpW89ybcT); die vier parallelen Aufrufe (14.12., 16.12. 20:30/20:35, 18.12.) liefen nicht, Wiederholung nach 7 Std. abgelehnt (Freigabe abgelaufen) | Sergej muss erneut kurz antworten; dann die vier Aufgaben einzeln nacheinander anlegen |
 | 11.12.2026 | YouTube Shorts n6TzdQ2jg6g (05.12.), DAup_DkuhRQ (08.12.), hB8yAaCQ334 (10.12.) | als „Deleted video“ gelistet | Wie in den Vorwochen: alle Shorts dieser Reihe gelöscht, die Shorts der anderen Reihe (Gt9Rk-1laIc, 3IYDyFQfd3E, UJZ3wKa6_r8) sind online. Doppelte Uploads zur selben Minute sind die naheliegende Ursache; Klärung bei Sergej |
 | 18.12.2026 | Einplanen der Posting-Aufträge KW52 (3 Aufgaben) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (5. Woche in Folge) | Nichts eingeplant. Auftragstexte in strategie/auftraege-kw52/, Medien HTTP 200. Sergej muss per Antwort freigeben („Freigabe KW52“) oder die Aufgaben selbst anlegen |
+| 20.12.2026 18:34 | Hygiene-Reel: YOUTUBE_UPDATE_VIDEO privacy_status public | HTTP 403 quotaExceeded | Video MujowFnBWvw bleibt privat; Sergej stellt es in YouTube Studio auf öffentlich oder es wird nach Kontingent-Reset (Mitternacht Pazifikzeit) nachgeholt. Kein erneuter Upload nötig |
 
 ## Auswertung KW47 (23.11.2026)
 
