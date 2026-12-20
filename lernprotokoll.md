@@ -360,3 +360,98 @@ Verworfen: Der Zeit-Test 20:30 für Karussells/Stories (seit KW49) hat in vier W
 - Prozess: Einplanen am 18.12. erneut abgelehnt. Auftragstexte in strategie/auftraege-kw52/.
 
 - 18.12.2026 18:31 (Auftrag Sergej vom 16.12.): Reel „Rheuma und die Füße“ veröffentlicht. Instagram https://www.instagram.com/reel/DhGS5kvhIhy/ · YouTube https://www.youtube.com/shorts/20Z31EPIp3c (privat hochgeladen, Verarbeitung und Dateigröße 13777277 Byte geprüft, dann öffentlich). Caption wortgleich geprüft, Hashtags in der Caption vorhanden.
+
+## Profil-Auswertung 20.12.2026
+
+Stand 20.12.2026 ca. 10 Uhr MEZ (Auftrag Sergej vom 17.12.). Zeitraum 7 Tage: 13.12. 10 Uhr bis 20.12. 10 Uhr; 28 Tage: 22.11. bis 20.12. Vergleich mit KW51 (11.–17.12.), KW50 (04.–10.12.) und Ausgangslage KW46. Quelle: Instagram Graph API und YouTube Data API über Composio, nur zurückgegebene Werte. Das Hygiene-Reel vom 20.12. (18:30) ist noch nicht erschienen. Nichts gepostet, nichts im Profil geändert.
+
+### Konto
+
+| Kennzahl | KW46 (Ausgangslage) | KW50 | KW51 | Letzte 7 Tage | Letzte 28 Tage |
+|---|---|---|---|---|---|
+| Erreichte Konten | 106 | 893 | 461 | 565 (+104 / +23 % zu KW51) | 2.246 (Einzelkonten, nicht addierbar) |
+| Aufrufe (views) | 302 | 1.436 | 773 | 1.029 (+256 / +33 %) | 4.587 |
+| Interagierende Konten | 2 | 7 | 3 | 6 | 18 |
+| Interaktionen gesamt | 6 | 62 | 7 | 11 | 92 |
+| Speichern | 0 | 0 | 0 | 0 | 0 |
+| Teilen | 1 | 5 | 3 | 4 | 18 |
+| Profilaufrufe | 2 | 10 | 7 | 8 | 33 |
+| Website-Klicks | 1 | 0 | 0 | 0 | 0 |
+| Profil-Link-Taps | 0 | 0 | 0 | 0 | 0 |
+| Follower | nicht erfasst | 105 (11.12.) | 104 (18.12.) | 104 (20.12.) | – |
+| Beiträge gesamt | nicht erfasst | 95 | 99 | 102 | – |
+| online_followers | nicht verfügbar | – | – | nicht verfügbar (leere Antwort) | – |
+
+Hinweis: Die Zeiträume sind nicht deckungsgleich (7 Tage bis 20.12. gegenüber 11.–17.12.). Reichweite 7 Tage nach Herkunft: 30 Follower, 530 Nicht-Follower (94 %). Follows/Unfollows: Aufschlüsselung 0 Follower / 2 Nicht-Follower, Gesamtwert nicht verfügbar; Follower netto unverändert bei 104.
+
+Tägliche Reichweite (Instagram-Tag, Ende ca. 09:00 MEZ): 04.12. 71 · 05.12. 343 · 06.12. 31 · 07.12. 5 · 08.12. 299 · 09.12. 80 · 10.12. 247 · 11.12. 26 · 12.12. 156 · 13.12. 52 · 14.12. 9 · 15.12. 180 · 16.12. 24 · 17.12. 158 · 18.12. 161 · 19.12. 159 · 20.12. 4 (Tag läuft noch).
+
+### Beitrags-Rangliste (Lifetime, Stand 20.12., 28 Tage, 21 Beiträge)
+
+Sortiert nach (Speichern+Teilen)/Reichweite, dann Reichweite. Speichern ist bei allen 0, Teilen 0–2: Die Quote misst fast nur die Kehrseite der Reichweite. Brauchbarer sind Reichweite und Ø Wiedergabezeit. Kommentare überall 0. Reel-Länge wurde nicht abgerufen, daher keine Wiedergabe in Prozent.
+
+| Rang | Beitrag | Reichweite | Aufrufe | Speichern | Teilen | Quote | Likes | Ø Wiedergabe |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 28.11. Karussell Behandlungsablauf | 100 | 147 | 0 | 1 | 1,0 % | 2 | – |
+| 2 | 01.12. Reel Insulin | 107 | 130 | 0 | 1 | 0,9 % | 2 | 5,4 s |
+| 3 | 27.11. Reel Hühnerauge | 240 | 270 | 0 | 2 | 0,8 % | 3 | 5,0 s |
+| 4 | 19.12. Reel Eingewachsene Nägel (Zehi) | 153 | 164 | 0 | 1 | 0,7 % | 2 | 4,6 s |
+| 5 | 18.12. Reel Rheuma (Zehi) | 159 | 179 | 0 | 1 | 0,6 % | 0 | 3,6 s |
+| 6 | 08.12. Reel Juckt es zwischen den Zehen (Werbung) | 159 | 179 | 0 | 1 | 0,6 % | 1 | 3,0 s |
+| 7 | 10.12. Reel Fußpilz | 171 | 192 | 0 | 1 | 0,6 % | 0 | 4,1 s |
+| 8 | 17.12. Reel Pflege-Ranking (Zehi) | 180 | 211 | 0 | 1 | 0,6 % | 1 | 6,9 s |
+| 9 | 02.12. Reel Eingewachsener Nagel (neue Fassung) | 184 | 202 | 0 | 1 | 0,5 % | 2 | 4,8 s |
+| 10 | 03.12. Reel RUCK Nova Pro (Werbung) | 196 | 218 | 0 | 1 | 0,5 % | 2 | 5,0 s |
+| 11 | 15.12. Reel Weiße Socken | 200 | 224 | 0 | 1 | 0,5 % | 0 | 4,7 s |
+| 12 | 03.12. Reel Öl ins Fußbad | 201 | 226 | 0 | 1 | 0,5 % | 1 | 6,0 s |
+| 13 | 24.11. Reel Eingewachsener Nagel | 201 | 230 | 0 | 1 | 0,5 % | 1 | 4,0 s |
+| 14 | 12.12. Reel Urea | 202 | 227 | 0 | 1 | 0,5 % | 0 | 4,9 s |
+| 15 | 05.12. Reel Nagelspange (Werbung) | 257 | 296 | 0 | 1 | 0,4 % | 1 | 4,1 s |
+| 16 | 29.11. Reel Stein im Schuh | 278 | 301 | 0 | 1 | 0,4 % | 1 | 4,1 s |
+| 17 | 08.12. Reel Cremst du zwischen den Zehen? | 281 | 300 | 0 | 1 | 0,4 % | 3 | 6,8 s |
+| 18 | 05.12. Reel Kalte Füße / Verbrühung | 122 | 136 | 0 | 0 | 0 % | 3 | 4,6 s |
+| 19 | 10.12. Reel Diabetes-Check (Werbung) | 119 | 132 | 0 | 0 | 0 % | 1 | 3,7 s |
+| 20 | 23.11. Karussell Eingewachsener Nagel | 31 | 80 | 0 | 0 | 0 % | 2 | – |
+| 21 | 13.12. Karussell Rissige Fersen | 22 | 61 | 0 | 0 | 0 % | 1 | – |
+
+Nach Reichweite: Bester Beitrag „Cremst du zwischen den Zehen?“ (281; Ø 6,8 s), danach Stein im Schuh (278). Schwächster Beitrag: Karussell Rissige Fersen (22). Stories: keine aktiv, Insights nicht abrufbar. Ø Reichweite: Reels 189 (n = 18), Karussells 51 (n = 3). Ø Wiedergabe über alle Reels 4,7 s.
+
+Neue Zehi-3D-Reels 17.–19.12.: Reichweite 180 / 159 / 153 (Ø 164) gegenüber 195 bei allen älteren Reels (Ø, n = 15). Kein Vorsprung, aber Pflege-Ranking hält mit 6,9 s am längsten. Rheuma (3,6 s) hält am schlechtesten.
+
+### YouTube (Kanal Sergej Wilt, @podologie.moenchengladbach)
+
+Abonnenten 2 (unverändert), 17 Videos, 8.664 Aufrufe gesamt (KW51: 6.819). Kommentare überall 0. Aufrufe je Short: Hühnerauge 1.221 · Creme/Schaum 982 · Winter-Fußbad 868 · Eingewachsener Zehennagel 3 Fehler (19.12.) 817 · Weiße Socken 769 · Diabetes-Check 726 · Stein im Schuh 581 · Rheuma 530 · Nagelspange 427 · Insulin 385 · Nagel 390 · Pflege-Ranking 371 · Juckt es 342 · Fußpilz 302 · Verbrühung 184 · Urea 106 · RUCK Nova Pro 5. Der Short vom 19.12. hat nach einem Tag mehr Aufrufe (817) als die Instagram-Reichweite des Reels (153).
+
+### Profil-Check (Quelle: API und öffentliche Seite)
+
+- Name: „Podologie Praxis wohlGefühl | Mönchengladbach“ – enthält Fach und Ort, gut.
+- Bio: „Podologische Praxis für Diabetiker, eingewachsene Nägel und Druckstellen. Staatlich geprüfter Podologe. Termin: Telefon, WhatsApp oder Website“ – kein Ort, keine Verordnung/Kasse, kein Öffnungszeiten-Hinweis, kein Zehi, kein Hinweis auf YouTube.
+- Link: www.wohlgefuehl-mg.de (Startseite, nicht direkt die Terminbuchung geprüft). Link-Taps 28 Tage: 0, Website-Klicks: 0.
+- Highlights, angepinnte Beiträge, Kontaktbutton, Profilbild: nicht verfügbar (weder API noch öffentliche Seite lesbar). Sergej bitte in der App prüfen.
+- Auffällig: Captions der Zehi-Reihe (andere Sitzung) enthalten Emojis und Du-Ansprache, abweichend vom Brand-Profil.
+
+### Wirkung des täglichen Postings seit 17.12.
+
+17.–19.12. je ein Reel: tägliche Reichweite 158 / 161 / 159 (3 Tage in Folge stabil). Zuvor an Tagen ohne Beitrag 9–52, an Reel-Tagen 156–343. Ehrlich eingeordnet: Das tägliche Posten stabilisiert die Reichweite um 160 pro Tag und füllt die Lücken, hebt aber das Niveau nicht (KW50 mit 6 Reels: 893, letzte 7 Tage: 565). Follower +0 (104), Speichern 0, Kommentare 0, Website-Klicks 0, 94 % Nicht-Follower. Datenbasis: 3 Tage – unsicher.
+
+### Posting-Zeit 18:30
+
+online_followers lieferte eine leere Antwort (nicht verfügbar). Letzter belastbarer Stand (KW51, Pazifikzeit +9 h): von 9 bis 22 Uhr flach, 20–25 von 104 Followern. Alle Reels erscheinen 18:31–18:33; ein Reel um 09:24 (27.11.) erreichte 240 Konten, ähnlich wie 18:30-Reels. Kein Anlass zur Änderung, kein Beleg für eine bessere Zeit.
+
+### Erkenntnisse
+
+1. Täglich ein Reel hält die Reichweite bei ca. 160 pro Tag; Lücken kosten (9–52). Wachstum kommt dadurch nicht.
+2. Reels (Ø 189) tragen die Reichweite, Karussells (Ø 51) nicht. Bestätigt.
+3. Die beste Wiedergabe haben A-oder-B-Fragen und Rankings (6,8 s und 6,9 s gegenüber Ø 4,7 s). Rheuma-Reel 3,6 s am schwächsten.
+4. Die Reichweite erzeugt keine Gespräche: 0 Speichern, 0 Kommentare, 0 Link-Taps, Follower 104 seit Wochen. Es fehlt die Brücke von Zuschauer zu Praxis (Bio, Link, Aufforderung).
+5. YouTube ist stärker als Instagram: Mehrere Shorts erreichen das 2- bis 5-Fache; aber nur 2 Abonnenten.
+
+### Empfehlungen (Top 5)
+
+1. Profil überarbeiten (Sergej in der App): Bio mit Ort, Zielgruppe (Diabetiker, Angehörige), Verordnung/Kasse, Öffnungszeiten, Link direkt zur Online-Terminbuchung; 3 Highlights (Termin, Verordnung, Hygiene); 3 Beiträge anpinnen. Grund: 94 % Nicht-Follower sehen das Profil, Bio und Link bringen bisher 0 Klicks. Ich liefere Textvorschläge für Bio und Highlight-Titel.
+2. Reel-Einstieg und Länge (ich setze um): Jedes neue Reel mit einer A-oder-B-Frage oder einem Ranking in der ersten Sekunde, unter 20 s, Untertitel. Grund: Pflege-Ranking und „Cremst du“ halten am längsten (6,8–6,9 s gegenüber Ø 4,7 s).
+3. Interaktion (Sergej + ich): Folgen-Aufforderung im letzten Bild, eine einfache Ja/Nein-Frage in der Caption, 1 Story pro Woche mit Fragen-Sticker (Sergej antwortet persönlich). Grund: 0 Kommentare und 0 Speichern in 28 Tagen. Zehi in jedem Titel nennen für Wiedererkennung.
+4. Rhythmus und Uhrzeit (ich setze um): Täglich ein Reel um 18:30 beibehalten, keine zweiten Reels am selben Tag, Karussell höchstens an reel-freien Tagen. Grund: Tage ohne Beitrag fallen auf 9–52 Konten, ein Zeitvorteil ist nicht belegt (online_followers leer).
+5. YouTube verknüpfen und Suchbegriffe (Sergej + ich): Jedes Reel weiter als Short hochladen; in der Bio „Mehr auf YouTube“, im Kanal Link zur Terminbuchung und Instagram; Suchbegriffe „Podologe Mönchengladbach“ in Namen, Bio und Caption. Grund: Shorts erreichen 2–5-mal mehr Aufrufe, aber 2 Abonnenten; Hühnerauge-Short 1.221 Aufrufe.
+
+Offen bei Sergej: Entscheidung, ob die Zehi-Captions (Emojis, Du) an das Brand-Profil angepasst werden.
