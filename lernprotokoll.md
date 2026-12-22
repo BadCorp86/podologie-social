@@ -38,7 +38,7 @@
 | 10.12.2026 18:32 | YouTube Short (media/2026-12-10_reel-diabetes-check.mp4, „Diabetes und Füße: 1 Minute pro Tag #Shorts“) | hB8yAaCQ334 | https://www.youtube.com/shorts/hB8yAaCQ334 |
 | 13.12.2026 20:31 | Karussell (media/2026-11-27_karussell/01–06.jpg, Rissige Fersen im Winter) | 18094668992244285 | https://www.instagram.com/p/Dg5opRnHU4K/ – Caption inkl. Hashtags vollständig |
 | 20.12.2026 18:32 | Reel „Hygiene in der Praxis“ (media/2026-12_gesundheit/reel-hygiene.mp4) + YouTube-Short | 18124151363006921 | https://www.instagram.com/reel/DhLces6RTIL/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/MujowFnBWvw – hochgeladen, verarbeitet (Größe 10191570 stimmt), aber noch PRIVAT: Umstellen auf öffentlich scheiterte an YouTube-Kontingent (403 quotaExceeded) |
-| 21.12.2026 18:31 | Reel „Gute Beratung“ (media/2026-12_gesundheit/reel-beratung.mp4) + YouTube-Short | 18038959169672930 | https://www.instagram.com/reel/DhOBQoSu4mp/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/wTotUwT82NY – hochgeladen, noch PRIVAT: Prüfung der Verarbeitung scheiterte an YouTube-Kontingent (403 quotaExceeded), Nachholen am 22.12. 09:23 eingeplant |
+| 21.12.2026 18:31 | Reel „Gute Beratung“ (media/2026-12_gesundheit/reel-beratung.mp4) + YouTube-Short | 18038959169672930 | https://www.instagram.com/reel/DhOBQoSu4mp/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/wTotUwT82NY – am 22.12. 09:24 öffentlich gestellt (processed, Größe 13168165 stimmt; 21.12. zunächst privat wegen quotaExceeded); Beschreibung: doppeltes „Termine:“ korrigiert |
 
 ## Fehler
 
