@@ -458,3 +458,4 @@ online_followers lieferte eine leere Antwort (nicht verfügbar). Letzter belastb
 5. YouTube verknüpfen und Suchbegriffe (Sergej + ich): Jedes Reel weiter als Short hochladen; in der Bio „Mehr auf YouTube“, im Kanal Link zur Terminbuchung und Instagram; Suchbegriffe „Podologe Mönchengladbach“ in Namen, Bio und Caption. Grund: Shorts erreichen 2–5-mal mehr Aufrufe, aber 2 Abonnenten; Hühnerauge-Short 1.221 Aufrufe.
 
 Offen bei Sergej: Entscheidung, ob die Zehi-Captions (Emojis, Du) an das Brand-Profil angepasst werden.
+| 23.12.2026 18:31 | Reel „Was ist eine PAVK?“ (media/2026-12_gesundheit/reel-pavk.mp4) + YouTube-Short | 18131352551514886 | https://www.instagram.com/reel/DhTK3TkN9G9/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/RCeurSyyvEk – direkt öffentlich hochgeladen (Status uploaded, Verarbeitung nicht geprüft) |
