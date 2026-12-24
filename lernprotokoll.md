@@ -39,6 +39,7 @@
 | 13.12.2026 20:31 | Karussell (media/2026-11-27_karussell/01–06.jpg, Rissige Fersen im Winter) | 18094668992244285 | https://www.instagram.com/p/Dg5opRnHU4K/ – Caption inkl. Hashtags vollständig |
 | 20.12.2026 18:32 | Reel „Hygiene in der Praxis“ (media/2026-12_gesundheit/reel-hygiene.mp4) + YouTube-Short | 18124151363006921 | https://www.instagram.com/reel/DhLces6RTIL/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/MujowFnBWvw – hochgeladen, verarbeitet (Größe 10191570 stimmt), aber noch PRIVAT: Umstellen auf öffentlich scheiterte an YouTube-Kontingent (403 quotaExceeded) |
 | 21.12.2026 18:31 | Reel „Gute Beratung“ (media/2026-12_gesundheit/reel-beratung.mp4) + YouTube-Short | 18038959169672930 | https://www.instagram.com/reel/DhOBQoSu4mp/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/wTotUwT82NY – am 22.12. 09:24 öffentlich gestellt (processed, Größe 13168165 stimmt; 21.12. zunächst privat wegen quotaExceeded); Beschreibung: doppeltes „Termine:“ korrigiert |
+| 24.12.2026 11:01 | Karussell (media/2026-12-11_karussell/01–06.jpg, „Podologe“ ist eine geschützte Berufsbezeichnung) | 18073766303790700 | https://www.instagram.com/p/DhU8LfLobLj/ – 6 Bilder mit Alt-Text, Hashtags in Caption vollständig |
 
 ## Fehler
 
