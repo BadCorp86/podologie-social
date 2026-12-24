@@ -40,6 +40,8 @@
 | 20.12.2026 18:32 | Reel „Hygiene in der Praxis“ (media/2026-12_gesundheit/reel-hygiene.mp4) + YouTube-Short | 18124151363006921 | https://www.instagram.com/reel/DhLces6RTIL/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/MujowFnBWvw – hochgeladen, verarbeitet (Größe 10191570 stimmt), aber noch PRIVAT: Umstellen auf öffentlich scheiterte an YouTube-Kontingent (403 quotaExceeded) |
 | 21.12.2026 18:31 | Reel „Gute Beratung“ (media/2026-12_gesundheit/reel-beratung.mp4) + YouTube-Short | 18038959169672930 | https://www.instagram.com/reel/DhOBQoSu4mp/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/wTotUwT82NY – am 22.12. 09:24 öffentlich gestellt (processed, Größe 13168165 stimmt; 21.12. zunächst privat wegen quotaExceeded); Beschreibung: doppeltes „Termine:“ korrigiert |
 | 24.12.2026 11:01 | Karussell (media/2026-12-11_karussell/01–06.jpg, „Podologe“ ist eine geschützte Berufsbezeichnung) | 18073766303790700 | https://www.instagram.com/p/DhU8LfLobLj/ – 6 Bilder mit Alt-Text, Hashtags in Caption vollständig |
+| 24.12.2026 11:06 | Story Frame 1/2 „Darf sich jeder Podologe nennen?“ (media/2026-12-11_story/01.jpg) | 17928232950225861 | https://www.instagram.com/stories/podologie.moenchengladbach/4059136113525232451 – ohne Caption |
+| 24.12.2026 11:06 | Story Frame 2/2 „Darf sich jeder Podologe nennen?“ (media/2026-12-11_story/02.jpg) | 18032734751921233 | https://www.instagram.com/stories/podologie.moenchengladbach/4059136228751136187 – ohne Caption |
 
 ## Fehler
 
