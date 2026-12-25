@@ -9,11 +9,11 @@
 | Mo 28.12. | 18:30 | Reel | 4 | Hygiene: Reinigen, Desinfizieren, Sterilisieren (Reel 20) | von anderer Aufgabe eingeplant |
 | Mo 28.12. | 19:00 | Reel | 2 | Arthrose in den Füßen (weicht wegen Reel 20 um 30 Min. aus) | von anderer Aufgabe eingeplant – Konflikt, Sergej entscheidet |
 | Di 29.12. | 18:30 | Collab-Reel | 2 | P03 Langzeit-Tamponade (Beauty-Konto, Collab) | von anderer Aufgabe eingeplant |
-| Di 29.12. | 18:30 | Story | 5 · Weg in die Praxis | Sie haben eine Verordnung? (2 Frames, nie veröffentlicht) | neu eingeplant (siehe unten) |
+| Di 29.12. | 18:30 | Story | 5 · Weg in die Praxis | Sie haben eine Verordnung? (2 Frames, nie veröffentlicht) | fertig, Einplanung wartet auf Freigabe |
 | Mi 30.12. | 18:30 | Reel | 3 | CVI (Gesundheits-Reel) | von anderer Aufgabe eingeplant |
 | Do 31.12. | 12:00 | Reel | – | Trailer „Unter der Haut“ (A1) | von anderer Aufgabe eingeplant |
 | Fr 01.01. | 18:30 | Karussell | – | „Unter der Haut“ A2 (8 Fragen) | von anderer Aufgabe eingeplant |
-| Fr 01.01. | 18:35 | Story | 2 · Früh erkannt | Früh kommen statt warten (2 Frames, neu) | neu eingeplant (siehe unten) |
+| Fr 01.01. | 18:35 | Story | 2 · Früh erkannt | Früh kommen statt warten (2 Frames, neu) | fertig, Einplanung wartet auf Freigabe |
 
 **Begründung:** Jeder Tag ist schon mit mindestens einem Feed-Beitrag belegt. Laut KW50–KW52 bringt ein zweiter Feed-Beitrag am selben Tag kaum Zusatzreichweite; deshalb nur zwei Stories als Ergänzung. Säulen der Woche (über alle Reihen): 2, 3, 4, 5 vertreten; Säule 1 fehlt (zuletzt 24.12.).
 
@@ -21,7 +21,7 @@
 
 **Prüfung:** Keine Emojis, Sie-Ansprache, keine Heilversprechen, keine Diagnosen, keine Preise/Rabatte, Hinweis auf ärztliche Abklärung, keine Markennennung, Logo nicht nachgebaut, keine KI-Füße. Beide neuen Frames als Bild angesehen (kein Überlauf, keine Tippfehler).
 
-**Einplanung:** Auftragstexte (Vorlage + HEUTIGER AUFTRAG) in strategie/auftraege-kw53/.
+**Einplanung:** Auftragstexte (Vorlage + HEUTIGER AUFTRAG) in strategie/auftraege-kw53/, Medien-URLs HTTP 200. create_trigger am 25.12. erneut abgelehnt (geplante Aufgabe darf ohne Antwort von Sergej keine Aufgaben anlegen). Sergej: kurz „Freigabe KW53“ antworten.
 
 ## Was Sergej beitragen kann
 - Mo 28.12.: Entscheiden, ob Hygiene-Video und Arthrose-Reel beide laufen sollen (zwei Reels an einem Tag, Hygiene-Thema zum zweiten Mal in 8 Tagen). Empfehlung: Arthrose auf einen freien Tag im Januar verschieben.
