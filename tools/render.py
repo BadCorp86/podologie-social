@@ -59,7 +59,7 @@ def slide_html(s, w, h, total, idx):
 def render(spec_path):
     spec = json.loads(pathlib.Path(spec_path).read_text())
     with sync_playwright() as pw:
-        b = pw.chromium.launch(executable_path="/usr/bin/google-chrome")
+        b = pw.chromium.launch(**({"executable_path":"/usr/bin/google-chrome"} if pathlib.Path("/usr/bin/google-chrome").exists() else {}))
         for set_ in spec:
             w, h = set_["size"]
             d = OUT / set_["name"]; d.mkdir(exist_ok=True)

@@ -462,3 +462,68 @@ online_followers lieferte eine leere Antwort (nicht verfügbar). Letzter belastb
 
 Offen bei Sergej: Entscheidung, ob die Zehi-Captions (Emojis, Du) an das Brand-Profil angepasst werden.
 | 23.12.2026 18:31 | Reel „Was ist eine PAVK?“ (media/2026-12_gesundheit/reel-pavk.mp4) + YouTube-Short | 18131352551514886 | https://www.instagram.com/reel/DhTK3TkN9G9/ – Hashtags in Caption vorhanden. YouTube: https://www.youtube.com/shorts/RCeurSyyvEk – direkt öffentlich hochgeladen (Status uploaded, Verarbeitung nicht geprüft) |
+
+## Auswertung KW52 (25.12.2026)
+
+Zeitraum 18.–24.12.2026 (Europe/Berlin, since/until 18.12. 00:00 bis 25.12. 00:00 MEZ). Vergleich mit der Vorwoche KW51 (11.–17.12.) und der Ausgangslage KW46 (09.–15.11.). Quelle: Instagram Graph API und YouTube Data API über Composio, nur zurückgegebene Werte. Beitragswerte Lifetime, Stand 25.12. ca. 10 Uhr (Karussell 24.12. erst 23 Stunden alt).
+
+### Konto
+
+| Kennzahl | KW46 (Ausgangslage) | KW51 (Vorwoche) | KW52 | Veränderung zur Vorwoche |
+|---|---|---|---|---|
+| Erreichte Konten | 106 | 461 | 640 | +179 (+39 %) |
+| Aufrufe (views) | 302 | 773 | 1.664 | +891 (gut 2-fach) |
+| Interagierende Konten | 2 | 3 | 7 | +4 |
+| Interaktionen gesamt | 6 | 7 | 14 | +7 |
+| Likes | – | 4 | 8 | +4 |
+| Speichern | 0 | 0 | 1 | +1 (erstes Speichern seit Start) |
+| Teilen | 1 | 3 | 5 | +2 |
+| Kommentare | – | 0 | 0 | 0 |
+| Profilaufrufe | 2 | 7 | 11 | +4 |
+| Website-Klicks | 1 | 0 | 1 | +1 |
+| Profil-Link-Taps | 0 | 0 | 0 | 0 |
+| Follows/Unfollows | 2 | nicht verfügbar | nicht verfügbar (leerer Wert) | – |
+| Follower gesamt | nicht erfasst | 104 (18.12.) | 104 (25.12.) | 0 |
+| Beiträge gesamt | nicht erfasst | 99 (18.12.) | 110 (25.12.) | +11 |
+
+Reichweite nach Herkunft: 601 Nicht-Follower, 35 Follower (94 % Nicht-Follower).
+Tägliche Reichweite (Instagram-Tag ab ca. 09:00 MEZ, zugeordnet nach dem Beitrag des Tages): 18.12. 161 (Rheuma) · 19.12. 159 (Nägel) · 20.12. 156 (Hygiene) · 21.12. 13 (Beratung) · 22.12. 134 (Olivenöl) · 23.12. 130 (PAVK) · 24.12. 84 (Karussell 11:00, Tag lief noch).
+
+Veröffentlicht: 6 Reels (18:31–18:33, je eins pro Tag, alle aus anderen Reihen bzw. Gesundheits-Reels), 1 Karussell aus diesem Repo (24.12. 11:01), 1 Story mit 2 Frames (24.12. 11:06). Die Story „Bewertung Fußpflege“ (22.12., andere Aufgabe) ist abgelaufen, keine Werte.
+
+### Beitrags-Rangliste (Lifetime, Stand 25.12. ca. 10 Uhr)
+
+Sortiert nach (Speichern+Teilen)/Reichweite, dann Reichweite.
+
+| Rang | Beitrag | Reihe / Format | Reichweite | Aufrufe | Speichern | Teilen | (Sp.+Te.)/Reichweite | Likes | Kommentare | Ø Wiedergabe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 23.12. Was ist eine PAVK? | Gesundheits-Reel (Zehi) | 35 | 40 | 1 | 0 | 2,9 % | 0 | 0 | 2,7 s |
+| 2 | 24.12. Karussell „Podologe“ ist geschützt (11:01) | Repo · 1 · Text-Karussell | 76 | 104 | 0 | 1 | 1,3 % | 1 | 0 | – (0 Profilbesuche) |
+| 3 | 18.12. Rheuma und die Füße | Gesundheits-Reel (Zehi) | 160 | 181 | 0 | 1 | 0,6 % | 0 | 0 | 3,6 s |
+| 4 | 22.12. Olivenöl für die Nägel | andere Reihe (Du, Emojis) | 162 | 176 | 0 | 1 | 0,6 % | 2 | 0 | 4,1 s |
+| 5 | 19.12. Eingewachsene Nägel, 3 Fehler | andere Reihe (Du, Emojis) | 183 | 204 | 0 | 1 | 0,5 % | 2 | 0 | 4,3 s |
+| 6 | 20.12. Hygiene in der Praxis | Gesundheits-Reel (Zehi) | 125 | 132 | 0 | 0 | 0 % | 0 | 0 | 3,6 s |
+| 7 | 21.12. Gute Beratung | Gesundheits-Reel (Zehi) | 14 | 17 | 0 | 0 | 0 % | 0 | 0 | 3,8 s |
+| – | 24.12. Story „Darf sich jeder Podologe nennen?“ (2 Frames) | Repo · 1 · Text-Story | 11 / 10 | 11 / 11 | – | 0 | – | – | Antworten 0 | Navigation 9 / 9 |
+
+Nach Reichweite bester Beitrag „Eingewachsene Nägel, 3 Fehler“ (183), schwächster „Gute Beratung“ (14) und PAVK (35). Die Quote ist bei 0–1 Speichern/Teilen weiter kaum aussagekräftig.
+
+YouTube (Kanal: 2 Abonnenten, 19 Videos, 9.659 Aufrufe gesamt; 20.12.: 8.664): Eingewachsener Zehennagel 3 Fehler 878 Aufrufe, 3 Likes, 1 Kommentar (erster Kommentar seit Start) · Rheuma 536 · Olivenöl 441 · Beratung 40. Hygiene (MujowFnBWvw) ist seit 20.12. weiter **privat** (0 Aufrufe), PAVK (RCeurSyyvEk) steht in der Upload-Liste, die Video-API findet es aber nicht (privat, gelöscht oder in Prüfung) – nicht verfügbar.
+
+online_followers (6 Tage, Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 08 Uhr 22 · 10 Uhr 22 · 11 Uhr 22 · 12 Uhr 24 · 15 Uhr 21 · 18 Uhr 22 · 19 Uhr 23 · 20 Uhr 24 · 21 Uhr 22 · 22 Uhr 22 · 23 Uhr 16; nachts 3–10. Von 8 bis 22 Uhr flach (21–24 von 104 Followern).
+
+### Erkenntnisse (Stand KW52, n = 29 Feed-Beiträge seit Start – weiter vorläufig)
+1. **Kontinuität vor allem anderen.** Bestätigt zum sechsten Mal: ein Beitrag pro Tag ergibt 640 Konten (+39 %). Aber ein schwacher Beitrag kostet den Tag fast komplett (21.12.: 13 Konten). (bestätigt)
+2. **Ein Reel pro Tag trägt die Reichweite – wenn der Einstieg ein konkretes Alltagsproblem ist.** Geschärft: „3 Fehler beim Nagel“ (183) und „Olivenöl für die Nägel“ (162) liefen, „Gute Beratung“ (14) und „Was ist eine PAVK?“ (35) fielen durch. Abstrakte Themen und Fachbegriffe im ersten Satz meiden; Fachthemen über ein Symptom einleiten („Kalte Füße beim Gehen?“ statt „Was ist eine PAVK?“). (geschärft, ersetzt nicht Regel 3 aus KW51)
+3. **A-oder-B-Frage oder Fehler-Liste hält am längsten.** Bestätigt: alle Reels der Woche 2,7–4,3 s, das Ranking-Reel (17.12.) liegt mit 6,9 s weiter vorn. Erklär-Reels über Krankheitsbilder halten am kürzesten (2,7–3,8 s).
+4. **Karussell am Vormittag besser als am Abend – Test lohnt.** Neu, unsicher (n = 1, Heiligabend): Karussell 24.12. 11:01 erreichte 76 Konten nach 23 Stunden, das Karussell 13.12. 20:31 nur 23. online_followers ist tagsüber flach, die Uhrzeit allein erklärt es also nicht. Nächstes Karussell an einem freien Tag wieder um 11:00 testen. Reels bleiben 18:30.
+5. **Erste kleine Bewegung bei der Wirkung, aber noch keine Follower.** Erstes Speichern (PAVK), erster Website-Klick seit KW46, erster YouTube-Kommentar, Profilaufrufe 11 (Vorwoche 7). Follower weiter 104, Kommentare auf Instagram 0. (geschärft)
+
+Verworfen: nichts. Regel „YouTube ist der zweite Reichweitenkanal“ (KW51) bleibt, ist diese Woche aber durch zwei nicht öffentliche Shorts (Hygiene, PAVK) geschwächt.
+
+### Entscheidungen für KW53 (Sa 26.12.2026–Fr 01.01.2027)
+- Alle 7 Tage sind bereits durch andere Aufgaben mit Feed-Beiträgen belegt: Sa 26.12. Reel Schuh-Daumentest (+ Collab-Reel P01 vom Beauty-Konto) · So 27.12. Gicht · Mo 28.12. Hygiene-Video (Reel 20) **und** Arthrose (weicht laut eigener Regel auf 19:00 aus) · Di 29.12. Collab-Reel P03 (Beauty-Konto) · Mi 30.12. CVI · Do 31.12. 12:00 Trailer „Unter der Haut“ · Fr 01.01. 18:30 Karussell „Unter der Haut“ A2. Daher **kein neuer Feed-Beitrag** aus dieser Auswertung (Regel 1 aus KW50: kein zweiter Feed-Beitrag am selben Tag).
+- Ergänzend 2 Stories (keine Feed-Konflikte): Di 29.12. 18:30 „Sie haben eine Verordnung?“ (Säule 5, fertig, nie veröffentlicht) · Fr 01.01. 18:35 „Früh kommen statt warten“ (Säule 2, neu, Jahresanfang).
+- Zeit: Reels/Stories 18:30 (Standard, keine Änderung – online_followers flach). Karussell-Test 11:00 beim nächsten freien Tag.
+- Kein Reel aus diesem Repo (keine freien Tage), kein Hygiene-Reel aus Clips (media/clips-hygiene/ leer).
+- Offen bei Sergej: Doppel-Reel am 28.12. (Hygiene-Video + Arthrose) und Themenwiederholung Hygiene (20.12. und 28.12.); YouTube-Hygiene-Short seit 20.12. privat; PAVK-Short nicht auffindbar.
