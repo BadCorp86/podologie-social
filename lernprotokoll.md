@@ -528,3 +528,6 @@ Verworfen: nichts. Regel „YouTube ist der zweite Reichweitenkanal“ (KW51) bl
 - Zeit: Reels/Stories 18:30 (Standard, keine Änderung – online_followers flach). Karussell-Test 11:00 beim nächsten freien Tag.
 - Kein Reel aus diesem Repo (keine freien Tage), kein Hygiene-Reel aus Clips (media/clips-hygiene/ leer).
 - Offen bei Sergej: Doppel-Reel am 28.12. (Hygiene-Video + Arthrose) und Themenwiederholung Hygiene (20.12. und 28.12.); YouTube-Hygiene-Short seit 20.12. privat; PAVK-Short nicht auffindbar.
+
+## Protokoll 27.12.2026
+- 27.12. 18:30 Reel „Gicht im Großzeh“: Instagram veröffentlicht (https://www.instagram.com/reel/DhdeHzKxMRf/), Hashtag-Zeile in Caption geprüft. YouTube: nicht veröffentlicht – Tageskontingent für Video-Uploads erschöpft (HTTP 429, 2 Versuche); Upload offen, Datei: media/2026-12_gesundheit/reel-gicht.mp4.
