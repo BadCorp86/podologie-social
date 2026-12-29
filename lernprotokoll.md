@@ -42,6 +42,8 @@
 | 24.12.2026 11:01 | Karussell (media/2026-12-11_karussell/01–06.jpg, „Podologe“ ist eine geschützte Berufsbezeichnung) | 18073766303790700 | https://www.instagram.com/p/DhU8LfLobLj/ – 6 Bilder mit Alt-Text, Hashtags in Caption vollständig |
 | 24.12.2026 11:06 | Story Frame 1/2 „Darf sich jeder Podologe nennen?“ (media/2026-12-11_story/01.jpg) | 17928232950225861 | https://www.instagram.com/stories/podologie.moenchengladbach/4059136113525232451 – ohne Caption |
 | 24.12.2026 11:06 | Story Frame 2/2 „Darf sich jeder Podologe nennen?“ (media/2026-12-11_story/02.jpg) | 18032734751921233 | https://www.instagram.com/stories/podologie.moenchengladbach/4059136228751136187 – ohne Caption |
+| 29.12.2026 18:31 | Story Frame 1/2 „Sie haben eine Verordnung?“ (media/2026-12-04_story/01.jpg) | 18138813088796910 | https://www.instagram.com/stories/podologie.moenchengladbach/4062984062067030635 – ohne Caption |
+| 29.12.2026 18:31 | Story Frame 2/2 „Sie haben eine Verordnung?“ (media/2026-12-04_story/02.jpg) | 18129572300318625 | https://www.instagram.com/stories/podologie.moenchengladbach/4062984187804733113 – ohne Caption |
 
 ## Fehler
 
