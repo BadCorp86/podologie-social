@@ -536,3 +536,6 @@ Verworfen: nichts. Regel „YouTube ist der zweite Reichweitenkanal“ (KW51) bl
 
 ## Protokoll 28.12.2026
 - 28.12. 19:00 Reel „Arthrose in den Füßen“ (30 Minuten nach dem Hygiene-Reel von 18:30): Instagram veröffentlicht (https://www.instagram.com/reel/DhgGIyGCcJu/), Hashtag-Zeile in Caption geprüft. YouTube: nicht veröffentlicht – Tageskontingent für Video-Uploads erschöpft (HTTP 429, 2 Versuche); Upload offen, Datei: media/2026-12_gesundheit/reel-arthrose.mp4.
+
+## Protokoll 30.12.2026
+- 30.12. 19:00 Reel „CVI“ (30 Minuten nach dem Zehennagel-Reel von 18:30): Instagram veröffentlicht (https://www.instagram.com/reel/DhlPw4jKMT-/), Hashtag-Zeile in Caption geprüft. YouTube: nicht veröffentlicht – Tageskontingent für Video-Uploads erschöpft (HTTP 429, 2 Versuche); Upload offen, Datei: media/2026-12_gesundheit/reel-cvi.mp4.
