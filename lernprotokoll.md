@@ -44,6 +44,8 @@
 | 24.12.2026 11:06 | Story Frame 2/2 „Darf sich jeder Podologe nennen?“ (media/2026-12-11_story/02.jpg) | 18032734751921233 | https://www.instagram.com/stories/podologie.moenchengladbach/4059136228751136187 – ohne Caption |
 | 29.12.2026 18:31 | Story Frame 1/2 „Sie haben eine Verordnung?“ (media/2026-12-04_story/01.jpg) | 18138813088796910 | https://www.instagram.com/stories/podologie.moenchengladbach/4062984062067030635 – ohne Caption |
 | 29.12.2026 18:31 | Story Frame 2/2 „Sie haben eine Verordnung?“ (media/2026-12-04_story/02.jpg) | 18129572300318625 | https://www.instagram.com/stories/podologie.moenchengladbach/4062984187804733113 – ohne Caption |
+| 31.12.2026 12:01 | Reel „Unter der Haut A1“ – Trailer (media/2027-01_unter-der-haut/a1-trailer.mp4) | 18102095585406412 | https://www.instagram.com/reel/DhnEoA3NyXu/ – Caption inkl. Hashtags vollständig |
+| 31.12.2026 12:03 | YouTube Short „Unter der Haut A1“ – Trailer („Was steckt unter deiner Haut? Neue Serie ab 5. Januar #shorts“) | HB8k9Z0ryVw | https://www.youtube.com/shorts/HB8k9Z0ryVw – hochgeladen, aber noch PRIVAT: Prüfung (processingDetails/fileDetails) und Freischaltung scheiterten an YouTube-Kontingent (403 quotaExceeded). Erwartete Größe 11290857 |
 
 ## Fehler
 
@@ -68,6 +70,7 @@
 | 18.12.2026 | Einplanen der Posting-Aufträge KW52 (3 Aufgaben) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (5. Woche in Folge) | Nichts eingeplant. Auftragstexte in strategie/auftraege-kw52/, Medien HTTP 200. Sergej muss per Antwort freigeben („Freigabe KW52“) oder die Aufgaben selbst anlegen – Freigabe am 23.12. erteilt: Karussell und Story 24.12. angelegt, Story 21.12. entfallen (Termin vorbei) |
 | 20.12.2026 18:34 | Hygiene-Reel: YOUTUBE_UPDATE_VIDEO privacy_status public | HTTP 403 quotaExceeded | Video MujowFnBWvw bleibt privat; Sergej stellt es in YouTube Studio auf öffentlich oder es wird nach Kontingent-Reset (Mitternacht Pazifikzeit) nachgeholt. Kein erneuter Upload nötig |
 | 25.12.2026 | Einplanen der Posting-Aufträge KW53 (2 Stories: 29.12. 18:30, 01.01. 18:35) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (6. Woche in Folge) | Nichts eingeplant. Auftragstexte in strategie/auftraege-kw53/, Medien HTTP 200. Freigabe am 26.12. erteilt: beide Stories angelegt (trig_01UgyGJVQG3q1n7R4E437NfC, trig_01NuWq5i3S34QFRUSvSfevRL) |
+| 31.12.2026 12:06 | Trailer „Unter der Haut A1“: YOUTUBE_GET_VIDEO_DETAILS_BATCH | HTTP 403 quotaExceeded | Video HB8k9Z0ryVw bleibt privat, nicht neu hochladen. Nach Kontingent-Reset (09:00 MEZ) Status/Größe prüfen und öffentlich stellen, oder Sergej stellt es in YouTube Studio auf öffentlich |
 
 ## Auswertung KW47 (23.11.2026)
 
