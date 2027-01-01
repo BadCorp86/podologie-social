@@ -71,6 +71,7 @@
 | 20.12.2026 18:34 | Hygiene-Reel: YOUTUBE_UPDATE_VIDEO privacy_status public | HTTP 403 quotaExceeded | Video MujowFnBWvw bleibt privat; Sergej stellt es in YouTube Studio auf öffentlich oder es wird nach Kontingent-Reset (Mitternacht Pazifikzeit) nachgeholt. Kein erneuter Upload nötig |
 | 25.12.2026 | Einplanen der Posting-Aufträge KW53 (2 Stories: 29.12. 18:30, 01.01. 18:35) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (6. Woche in Folge) | Nichts eingeplant. Auftragstexte in strategie/auftraege-kw53/, Medien HTTP 200. Freigabe am 26.12. erteilt: beide Stories angelegt (trig_01UgyGJVQG3q1n7R4E437NfC, trig_01NuWq5i3S34QFRUSvSfevRL) |
 | 31.12.2026 12:06 | Trailer „Unter der Haut A1“: YOUTUBE_GET_VIDEO_DETAILS_BATCH | HTTP 403 quotaExceeded | Video HB8k9Z0ryVw bleibt privat, nicht neu hochladen. Nach Kontingent-Reset (09:00 MEZ) Status/Größe prüfen und öffentlich stellen, oder Sergej stellt es in YouTube Studio auf öffentlich |
+| 01.01.2027 | Einplanen der Posting-Aufträge KW01 (3 Stories: 06., 07., 08.01. je 18:35) | create_trigger: „In a scheduled task's run, a call that creates, changes or deletes a scheduled task needs the user's approval“ (7. Woche in Folge) | Nichts eingeplant. Auftragstexte in strategie/auftraege-kw01/, Medien HTTP 200. Sergej muss per Antwort freigeben („Freigabe KW01“) |
 
 ## Auswertung KW47 (23.11.2026)
 

@@ -26,7 +26,7 @@
 
 **Prüfung:** Keine Emojis, Sie-Ansprache, keine Heilversprechen, keine Diagnosen, keine Preise/Rabatte, Hinweis auf ärztliche Abklärung, keine Markennennung, Logo nicht nachgebaut, keine KI-Füße. Alle 6 Frames als Kontaktbogen angesehen (kein Überlauf, keine Tippfehler).
 
-**Einplanung:** Auftragstexte (Vorlage + HEUTIGER AUFTRAG) in strategie/auftraege-kw01/.
+**Einplanung:** Auftragstexte (Vorlage + HEUTIGER AUFTRAG) in strategie/auftraege-kw01/, Medien-URLs HTTP 200. create_trigger am 01.01. abgelehnt (geplante Aufgabe darf ohne Antwort von Sergej keine Aufgaben anlegen). Sergej antwortet „Freigabe KW01“, dann werden die drei Aufgaben angelegt.
 
 ## Was Sergej beitragen kann
 - 03.01. und 04.01.: Entscheiden, ob jeweils beide Podologie-Reels laufen sollen (Empfehlung: je eines auf einen freien Tag später im Januar).
