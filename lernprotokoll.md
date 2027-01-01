@@ -46,6 +46,7 @@
 | 29.12.2026 18:31 | Story Frame 2/2 „Sie haben eine Verordnung?“ (media/2026-12-04_story/02.jpg) | 18129572300318625 | https://www.instagram.com/stories/podologie.moenchengladbach/4062984187804733113 – ohne Caption |
 | 31.12.2026 12:01 | Reel „Unter der Haut A1“ – Trailer (media/2027-01_unter-der-haut/a1-trailer.mp4) | 18102095585406412 | https://www.instagram.com/reel/DhnEoA3NyXu/ – Caption inkl. Hashtags vollständig |
 | 31.12.2026 12:03 | YouTube Short „Unter der Haut A1“ – Trailer („Was steckt unter deiner Haut? Neue Serie ab 5. Januar #shorts“) | HB8k9Z0ryVw | https://www.youtube.com/shorts/HB8k9Z0ryVw – hochgeladen, aber noch PRIVAT: Prüfung (processingDetails/fileDetails) und Freischaltung scheiterten an YouTube-Kontingent (403 quotaExceeded). Erwartete Größe 11290857 |
+| 01.01.2027 18:31 | Karussell „Unter der Haut A2“ (media/2027-01_unter-der-haut/a2-karussell-1–6.jpg, nur Instagram) | 18179806699480379 | https://www.instagram.com/p/DhqWCOTFJlR/ – 6 Bilder mit Alt-Texten, Caption inkl. Hashtags vollständig |
 
 ## Fehler
 
