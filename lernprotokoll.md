@@ -542,3 +542,70 @@ Verworfen: nichts. Regel „YouTube ist der zweite Reichweitenkanal“ (KW51) bl
 
 ## Protokoll 30.12.2026
 - 30.12. 19:00 Reel „CVI“ (30 Minuten nach dem Zehennagel-Reel von 18:30): Instagram veröffentlicht (https://www.instagram.com/reel/DhlPw4jKMT-/), Hashtag-Zeile in Caption geprüft. YouTube: nicht veröffentlicht – Tageskontingent für Video-Uploads erschöpft (HTTP 429, 2 Versuche); Upload offen, Datei: media/2026-12_gesundheit/reel-cvi.mp4.
+
+## Auswertung KW53 (01.01.2027)
+
+Zeitraum 25.–31.12.2026 (Europe/Berlin, since/until 25.12. 00:00 bis 01.01. 00:00 MEZ). Vergleich mit der Vorwoche KW52 (18.–24.12.) und der Ausgangslage KW46 (09.–15.11.). Quelle: Instagram Graph API und YouTube Data API über Composio, nur zurückgegebene Werte. Beitragswerte Lifetime, Stand 01.01. ca. 10 Uhr (Trailer 31.12. erst 22 Stunden alt).
+
+### Konto
+
+| Kennzahl | KW46 (Ausgangslage) | KW52 (Vorwoche) | KW53 | Veränderung zur Vorwoche |
+|---|---|---|---|---|
+| Erreichte Konten | 106 | 640 | 1.018 | +378 (+59 %) |
+| Aufrufe (views) | 302 | 1.664 | 4.689 | +3.025 (2,8-fach) |
+| Interagierende Konten | 2 | 7 | 44 | +37 |
+| Interaktionen gesamt | 6 | 14 | 66 | +52 |
+| Likes | – | 8 | 48 | +40 |
+| Kommentare | – | 0 | 10 | +10 (Kontowert; je Beitrag nur beim Gicht-Reel 2 sichtbar) |
+| Speichern | 0 | 1 | 1 | 0 |
+| Teilen | 1 | 5 | 7 | +2 |
+| Profilaufrufe | 2 | 11 | 11 | 0 |
+| Website-Klicks | 1 | 1 | 0 | -1 |
+| Profil-Link-Taps | 0 | 0 | 0 | 0 |
+| Follows/Unfollows | 2 | nicht verfügbar | nicht verfügbar (leerer Wert) | – |
+| Follower gesamt | nicht erfasst | 104 (25.12.) | 105 (01.01.) | +1 |
+| Beiträge gesamt | nicht erfasst | 110 (25.12.) | 123 (01.01.) | +13 |
+
+Reichweite nach Herkunft: 987 Nicht-Follower, 37 Follower (97 % Nicht-Follower).
+Tägliche Reichweite (Instagram-Tag ab ca. 09:00 MEZ): 24.12. 128 · 25.12. 168 (Satire) · 26.12. 211 (Daumen-Test) · 27.12. 251 (Gicht) · 28.12. 211 (Hygiene + Arthrose) · 29.12. 211 (PSA + Story) · 30.12. 175 (Plan B + CVI). 31.12. nicht geliefert.
+
+Veröffentlicht: 9 Reels (aus anderen Reihen und Gesundheits-Reels; an zwei Tagen je zwei Reels, 18:30 und 19:00), 1 Story mit 2 Frames aus diesem Repo (29.12. 18:31, Verordnung). Kein Karussell.
+
+### Beitrags-Rangliste (Lifetime, Stand 01.01. ca. 10 Uhr)
+
+Sortiert nach (Speichern+Teilen)/Reichweite, dann Reichweite. Speichern überall 0, Teilen 0–1 – die Quote bleibt kaum aussagekräftig; Reichweite und Wiedergabedauer sind die besseren Maßstäbe.
+
+| Rang | Beitrag | Reihe / Format | Reichweite | Aufrufe | Speichern | Teilen | (Sp.+Te.)/Reichweite | Likes | Kommentare | Ø Wiedergabe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 30.12. 19:00 CVI | Gesundheits-Reel (Zehi) | 106 | 120 | 0 | 1 | 0,9 % | 1 | 0 | 2,6 s |
+| 2 | 28.12. 19:00 Arthrose | Gesundheits-Reel (Zehi) | 131 | 146 | 0 | 1 | 0,8 % | 0 | 0 | 2,5 s |
+| 3 | 31.12. 12:01 Trailer „Unter der Haut“ A1 | Serie (Du, 3D) | 163 | 181 | 0 | 1 | 0,6 % | 0 | 0 | 3,2 s |
+| 4 | 26.12. Neue Schuhe? Daumen-Test | andere Reihe (Du, Emojis) | 199 | 230 | 0 | 1 | 0,5 % | 2 | 0 | 3,8 s |
+| 5 | 27.12. Gicht im Großzeh | Gesundheits-Reel (Zehi) | 221 | 266 | 0 | 1 | 0,5 % | 1 | 2 | 4,0 s |
+| 6 | 28.12. 18:30 Sauber, desinfiziert oder steril? | andere Reihe (Du, Emojis) | 276 | 305 | 0 | 1 | 0,4 % | 1 | 0 | 10,3 s |
+| 7 | 30.12. 18:30 Spange geht heute nicht, Plan B | Collab-Reel (Du, Emojis) | 134 | 153 | 0 | 0 | 0 % | 0 | 0 | 6,8 s |
+| 8 | 25.12. Satire Mission 1 (Kitzlig) | andere Reihe (Satire) | 125 | 145 | 0 | 0 | 0 % | 1 | 0 | 5,1 s |
+| 9 | 29.12. PSA in der Fußpflege, Teil 1 | andere Reihe (Fachpublikum) | 122 | 130 | 0 | 0 | 0 % | 2 | 0 | 9,2 s |
+| – | 29.12. Story „Sie haben eine Verordnung?“ (2 Frames) | Repo · 5 · Text-Story | nicht verfügbar | – | – | – | – | – | – | Insights nach Ablauf nicht abrufbar |
+
+Nach Reichweite bester Beitrag „Sauber, desinfiziert oder steril?“ (276, zugleich längste Wiedergabe seit Start mit 10,3 s), schwächster CVI (106, 2,6 s).
+
+YouTube (Kanal: 3 Abonnenten, 24 Videos, 10.395 Aufrufe gesamt; 25.12.: 2 / 19 / 9.659): Satire Mission 1 297 Aufrufe, 1 Like · Daumen-Test 162 · Sauber/desinfiziert/steril 117, 2 Likes · PSA Teil 1 32. Mit 0 Aufrufen (vermutlich privat, nicht geprüft): Trailer A1 HB8k9Z0ryVw, Plan B gFRTkN35RQE, Hygiene MujowFnBWvw (seit 20.12.), außerdem ein Video „Technischer Test Social Connector“ (xbU3s2_eSIE). Gicht, Arthrose und CVI fehlen auf YouTube (Upload-Kontingent erschöpft). PAVK RCeurSyyvEk: „Deleted video“. Kommentare 0.
+
+online_followers (6 Tage, Pazifikzeit +9 h = MEZ), Mittel pro Stunde: 09 Uhr 23 · 12 Uhr 25 · 17 Uhr 23 · 18 Uhr 24 · 19 Uhr 24 · 20 Uhr 24 · 21 Uhr 26 · 22 Uhr 26 · 23 Uhr 20; nachts 3–10. Von 9 bis 22 Uhr weiter flach (22–26 von 105 Followern).
+
+### Erkenntnisse (Stand KW53, n = 38 Feed-Beiträge seit Start – weiter vorläufig)
+1. **Kontinuität vor allem anderen – aber ein Reel pro Tag reicht.** Bestätigt zum siebten Mal: jeden Tag ein Reel ergibt 1.018 Konten (+59 %). Die zwei Tage mit zwei Reels (28.12., 30.12.) lagen mit 211 und 175 Konten nicht über den Tagen mit einem Reel (211–251); die 19:00-Reels erreichten nur 106–131. (bestätigt)
+2. **Nummerierte Schritte und Listen halten am längsten, Krankheits-Erklärreels am kürzesten.** Geschärft (ersetzt „A-oder-B-Frage hält am längsten“): „Sauber, desinfiziert oder steril?“ (3 Schritte) 10,3 s, „PSA“ (6 Punkte) 9,2 s, „Plan B“ 6,8 s; Zehi-Erklärreels zu Gicht, Arthrose, CVI 2,5–4,0 s. Neue Reels als Liste oder Schrittfolge mit Zahl im ersten Satz.
+3. **Einstieg über ein Alltagssymptom oder eine Alltagsfrage, nicht über den Fachbegriff.** Bestätigt: Gicht („Plötzlich rot, heiß …“) 221, Hygiene-Frage 276, Daumen-Test 199; CVI (Fachbegriff im Titel) 106. (bestätigt aus KW52)
+4. **Erste echte Interaktion, aber noch keine Brücke zur Praxis.** Neu: 44 interagierende Konten (Vorwoche 7), 48 Likes, 10 Kommentare. Dagegen weiter 0 Website-Klicks, 0 Link-Taps, Follower +1, 97 % Nicht-Follower, Speichern 1. (geschärft)
+5. **Posting-Zeit 18:30 bleibt.** online_followers ist von 9 bis 22 Uhr flach; 19:00-Reels waren schwächer als die 18:30-Reels derselben Tage (Thema unterscheidet sich, Datenbasis klein, unsicher). Der Karussell-Test 11:00 konnte nicht laufen (kein freier Tag). (bestätigt)
+
+Verworfen: nichts. „YouTube ist der zweite Reichweitenkanal“ (KW51) bleibt, wird aber durch Kontingent-Probleme ausgebremst (drei Reels nicht hochgeladen, drei Videos mit 0 Aufrufen).
+
+### Entscheidungen für KW01 (Sa 02.01.–Fr 08.01.2027)
+- Alle Tage sind durch andere Aufgaben mit Podologie-Reels belegt (02.01. PSA 2 + Collab P09 · 03.01. Echtes Reel 2/12 und COPD · 04.01. Schrunden und Quiz A3 · 05.01. Unter der Haut Folge 1 · 06.01. Echtes Reel 3/12 · 07.01. Hornhaut · 08.01. Mission 2). Daher **kein neuer Feed-Beitrag** aus dieser Auswertung.
+- Ergänzend 3 Stories um 18:35 (je 2 Frames, neu): Mi 06.01. „Ihr erster Termin“ (Säule 5) · Do 07.01. „Nasse Füße nach dem Spaziergang?“ (Säule 2, Winter) · Fr 08.01. „Was macht der Podologe, wann zuerst zum Arzt?“ (Säule 1). Alle drei mit nummerierter bzw. Listen-Struktur (Regel 2).
+- Zeit: 18:30 für Reels (fremd eingeplant), Stories 18:35. Keine Änderung.
+- Kein Hygiene-Reel aus Clips (media/clips-hygiene/ weiter leer).
+- Offen bei Sergej: zwei Podologie-Reels am 03.01. und 04.01.; mögliche Doppel-Veröffentlichung von „Unter der Haut“ (geplante Einzelaufgabe 05.01. plus wöchentliche Serienaufgabe); YouTube-Videos mit 0 Aufrufen (privat?) und fehlende Uploads Gicht/Arthrose/CVI.
